@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kilbride Systems — Infrastructure Intelligence</title>
+  <meta name="description" content="Find where major infrastructure can actually be built. An open intelligence database of Scottish infrastructure sites." />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="wordmark">KILBRIDE<span class="dot">·</span>SYSTEMS <small>Infrastructure Intelligence</small></div>
+      <nav class="main-nav">
+        <a href="index.html">Map</a>
+        <a href="index.html#sites">Sites</a>
+        <a href="methodology.html">Methodology</a>
+        <a href="about.html">About</a>
+        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark/light theme">◐ theme</button>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <h1>Find where major infrastructure can actually be built.</h1>
+      <p class="lede">
+        Kilbride Systems is an open research database on Scottish infrastructure sites — grid,
+        generation, storage, land and planning — with every fact attached to a source and
+        every uncertainty kept visible. <strong>This is not a marketing site.</strong> It is a
+        working intelligence record, made public.
+      </p>
+      <div class="search-box">
+        <input id="search-input" type="search" placeholder="Search by site name, KIB ID, location, technology, developer… e.g. &quot;Hunterston&quot;, &quot;400kV&quot;, &quot;data centre&quot;" autocomplete="off" />
+        <div id="search-results" class="search-results"></div>
+      </div>
+      <div class="search-hint">Try: KIB-0001 · Whitelee · 275kV · battery storage · Ayrshire · data centre</div>
+    </div>
+  </section>
+
+  <section class="map-section">
+    <div class="section-title">Scotland — site map (<span id="record-count">0</span> KIB records loaded)</div>
+    <div id="map"></div>
+    <div id="map-status" style="font-size:12px;color:var(--text-faint);margin-top:8px;"></div>
+  </section>
+
+  <div class="legend">
+    <div class="legend-item"><span class="badge badge-verified">Verified</span> independently corroborated</div>
+    <div class="legend-item"><span class="badge badge-developer_claim">Developer claim</span> stated only by the promoter</div>
+    <div class="legend-item"><span class="badge badge-secondary">Secondary source</span> not yet cross-checked against a primary document</div>
+    <div class="legend-item"><span class="badge badge-conflicting">Conflicting sources</span> sources disagree</div>
+    <div class="legend-item"><span class="badge badge-derived">Derived by Kilbride</span> calculated, not directly sourced</div>
+    <div class="legend-item"><span class="badge badge-unknown">Unknown</span> not yet researched</div>
+  </div>
+
+  <section class="table-section" id="sites">
+    <div class="section-title">All loaded sites</div>
+    <table class="site-table">
+      <thead>
+        <tr>
+          <th>KIB ID</th>
+          <th>Name</th>
+          <th>Type</th>
+          <th>Region</th>
+          <th>Status</th>
+          <th>Record confidence</th>
+        </tr>
+      </thead>
+      <tbody id="site-table-body">
+        <tr><td colspan="6" class="empty-note">Loading…</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div>© Kilbride Systems. Research database — not investment or planning advice.</div>
+      <nav>
+        <a href="methodology.html">Methodology</a>
+        <a href="about.html">About / Data integrity</a>
+        <a href="../data/index.json" target="_blank" rel="noopener">Source data (JSON)</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="js/theme.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

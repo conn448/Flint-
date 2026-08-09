@@ -1,0 +1,100 @@
+# Research Transfer Log
+
+This document records exactly what was transferred from the prior Kilbride
+Systems research conversation into this repository, how it was transferred,
+and — per the task requirements — what could **not** be transferred, and why.
+
+## What was received
+
+Three PDF exports, uploaded directly to this session on 2026-08-09:
+
+| File | Site | KIB ID |
+|---|---|---|
+| `a2799640-KIB0001Hunterston.pdf` | Hunterston | KIB-0001 |
+| `3f323b6f-KIB0002Whitelee.pdf` | Whitelee | KIB-0002 |
+| `6252937e-KIB0003SpangoValley.pdf` | Spango Valley (former IBM site), Greenock | KIB-0003 |
+
+Each PDF was a complete, structured research dossier (Identification, Why It
+Matters, Land, Grid, Power/Generation, Planning, Connectivity, Water,
+Community/Social Licence, Other Infrastructure, Development Activity Timeline,
+Kilbride Derived Data, Opportunities, Constraints/Risks, Kilbride Intelligence
+Summary, Source Register) ending with the marker `KIB-000X COMPLETE — WAITING
+FOR NEXT SITE`.
+
+## What was transferred
+
+**All three records were transcribed in full, preserving every fact, status
+label, source attribution, discrepancy, and unknown**, into:
+
+- `data/sites/KIB-0001.json`
+- `data/sites/KIB-0002.json`
+- `data/sites/KIB-0003.json`
+
+Nothing was simplified away, no unknown was converted into an assumption, and
+every noted contradiction between sources was preserved as a contradiction
+(not resolved, not averaged) — for example:
+
+- KIB-0001: the 320-acre vs. "over 350 acres" Hunterston PARC land-area
+  discrepancy; the 84ha vs 88.16ha Eneus Energy site-area discrepancy.
+- KIB-0002: the 55km² vs 83km² Whitelee site-area discrepancy; the 124 vs 140
+  turbine-count discrepancy for the repowering baseline.
+- KIB-0003: the "IBM exited by 2016" vs "IBM left in 2017" discrepancy.
+
+The site schema (`data/schema/SCHEMA.md`) and the confidence-category system
+(VERIFIED / DEVELOPER CLAIM / SECONDARY-SOURCED / CONFLICTING SOURCES /
+DERIVED BY KILBRIDE / UNKNOWN) were reverse-engineered directly from the
+consistent structure and status labels used across all three source
+documents, so the website's data model matches the original research's own
+methodology rather than imposing a new one.
+
+## What could NOT be transferred, and why
+
+This transfer is **only as complete as the three files provided**. The
+following are referenced *inside* the three transferred records but were not
+themselves supplied, and so could not be transferred:
+
+1. **KIB-0004 through KIB-0010 (and beyond).** The source documents refer
+   repeatedly to a wider "batch" — e.g. KIB-0001's source register mentions
+   cross-site naming-collision observations "flagged generically in the
+   KIB-0001–0010 batch cross-site observations"; KIB-0002 references
+   "Ravenscraig (KIB-0006)"; KIB-0003 references "Auchtertool, South Gyle,
+   and Larbert" as sites with mass-objection patterns. These site IDs and
+   names are known to exist in the wider Kilbride research, but **no
+   dossier file for any of them was provided in this session**, so none of
+   them could be transferred or added to this database. They are not
+   invented or stubbed here — they simply do not appear on the site.
+2. **A list of Scotland's existing small data-centre operators**
+   (referenced in KIB-0003 as "DataVita, Asanti & Atos, Pulsant, IOmart,
+   CenterServ, Lumen — are all located elsewhere per earlier batch
+   research") — mentioned but not supplied as its own record or dataset.
+3. **Source URLs.** None of the three source registers in the supplied PDFs
+   included hyperlinks — only title, organisation, date, and
+   primary/secondary classification. Every `url` field in
+   `data/sites/KIB-000X.json` is therefore `null`. This is a direct,
+   faithful transfer of what was provided (no URLs existed to transfer),
+   not a data-entry gap on this end — but it means the live site cannot
+   yet link out to original sources, only cite them by name. See "Adding
+   URLs" in the root `README.md` for how to fill these in later.
+4. **An original, standalone methodology/schema document**, if one exists in
+   the other conversation. None was supplied. `data/schema/SCHEMA.md` and
+   `methodology/README.md` in this repository are **reconstructions**,
+   inferred from the consistent patterns, section structure, and explicit
+   in-text rules ("per the schema rule," "per the 'never hide uncertainty'
+   rule") repeated across all three supplied records — not a verbatim copy
+   of an original methodology file, because none was received.
+5. **Any images, maps, GIS shapefiles, or diagrams.** The three PDFs were
+   text/table content only; no visual assets were included.
+6. **Any site records beyond KIB-0003** that may exist in the other
+   conversation but were not exported/attached to this session.
+
+## What this means for the live database
+
+The website currently contains exactly the three sites for which complete
+research was supplied: **KIB-0001 Hunterston, KIB-0002 Whitelee, KIB-0003
+Spango Valley.** No other sites were invented to populate the map, per the
+task's explicit instruction not to do so.
+
+When further KIB dossiers from the other conversation are exported and
+supplied, follow the "Adding a new KIB record" instructions in the root
+`README.md` — the architecture requires no rebuild, only a new JSON file plus
+one script run.
