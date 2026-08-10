@@ -2,7 +2,9 @@
   "id": "KIB-0002",
   "name": "Whitelee",
   "official_name": "Whitelee Wind Farm",
-  "alternative_names": ["Whitelee Windfarm (one word, used interchangeably in sources)"],
+  "alternative_names": [
+    "Whitelee Windfarm (one word, used interchangeably in sources)"
+  ],
   "site_type": "Existing operational onshore wind farm, currently in pre-application stage for a major repowering",
   "location": {
     "description": "Eaglesham Moor; main entrance/visitor centre in East Renfrewshire; majority of turbines in East Ayrshire and South Lanarkshire, ~20 miles south of Glasgow",
@@ -10,9 +12,18 @@
     "region": "Greater Glasgow / Ayrshire / Lanarkshire"
   },
   "coordinates": {
-    "primary": { "lat": 55.6728, "lng": -4.2856, "label": "Visitor centre / main entrance" },
+    "primary": {
+      "lat": 55.6728,
+      "lng": -4.2856,
+      "label": "Visitor centre / main entrance"
+    },
     "points": [
-      { "label": "Visitor centre / main entrance", "lat": 55.6728, "lng": -4.2856, "status": "VERIFIED" }
+      {
+        "label": "Visitor centre / main entrance",
+        "lat": 55.6728,
+        "lng": -4.2856,
+        "status": "VERIFIED"
+      }
     ]
   },
   "site_area": {
@@ -29,43 +40,131 @@
   "why_it_matters": "The UK's largest onshore wind farm, with an established 275kV grid connection since 2007, a documented curtailment/constraint-payment history, and — as of three weeks before this research — a newly announced, developer-confirmed plan to nearly double capacity to ~1,000 MW. It is also the site of a historical, formally refused expansion application (2016), giving Kilbride a rare directly-comparable pair of outcomes (refused vs. currently-proposed) at the same location.",
   "sections": {
     "land": [
-      { "fact": "Site spans Eaglesham Moor, extending into East Ayrshire and South Lanarkshire", "status": "VERIFIED", "source": "Wikipedia; Power Technology" },
-      { "fact": "Former forestry plantation, converted to wind farm + restored peatland/moorland habitat", "status": "VERIFIED", "source": "ScottishPower Renewables (developer primary)" },
-      { "fact": "ScottishPower Renewables has restored 1,113 hectares of peatland at Whitelee — described by the developer as \"an area the size of Falkirk\" — at a cost of £1.4m for the most recent phase (bringing SPR's total peatland restoration spend across all sites to £4m); potential to store the equivalent of 3.6 million tonnes of CO2", "status": "VERIFIED (developer primary, specific/technical, internally consistent, corroborated by a 2016 RSPB Nature of Scotland Sustainable Development Award)", "source": "ScottishPower Renewables" },
-      { "fact": "Specific SSSI/SPA/SAC designation status for the Eaglesham Moor site itself", "status": "UNKNOWN — not confirmed this pass. (Note: do not confuse with \"Whitelee Moor\" NNR/SSSI/SAC in Northumberland — different site.)", "source": null },
-      { "fact": "90km of road built during original construction, now used as a public cycling/walking/riding path", "status": "VERIFIED", "source": "Power Technology" }
+      {
+        "fact": "Site spans Eaglesham Moor, extending into East Ayrshire and South Lanarkshire",
+        "status": "VERIFIED",
+        "source": "Wikipedia; Power Technology"
+      },
+      {
+        "fact": "Former forestry plantation, converted to wind farm + restored peatland/moorland habitat",
+        "status": "VERIFIED",
+        "source": "ScottishPower Renewables (developer primary)"
+      },
+      {
+        "fact": "ScottishPower Renewables has restored 1,113 hectares of peatland at Whitelee — described by the developer as \"an area the size of Falkirk\" — at a cost of £1.4m for the most recent phase (bringing SPR's total peatland restoration spend across all sites to £4m); potential to store the equivalent of 3.6 million tonnes of CO2",
+        "status": "VERIFIED (developer primary, specific/technical, internally consistent, corroborated by a 2016 RSPB Nature of Scotland Sustainable Development Award)",
+        "source": "ScottishPower Renewables"
+      },
+      {
+        "fact": "Specific SSSI/SPA/SAC designation status for the Eaglesham Moor site itself",
+        "status": "UNKNOWN — not confirmed this pass. (Note: do not confuse with \"Whitelee Moor\" NNR/SSSI/SAC in Northumberland — different site.)",
+        "source": null
+      },
+      {
+        "fact": "90km of road built during original construction, now used as a public cycling/walking/riding path",
+        "status": "VERIFIED",
+        "source": "Power Technology"
+      }
     ],
     "grid": {
       "narrative": "The repowering plan is pre-application (planning application not due until Dec 2027), so no connection offer would yet exist — this absence is explicable by project stage, not a gap in research.",
       "facts": [
-        { "fact": "Whitelee substation: 275/33kV, built by SP Energy Networks (contractor: Cruickshanks), construction complete April 2007, ahead of the wind farm's 2008/2009 commissioning", "status": "VERIFIED (specific, technical, dated)", "source": "Voltimum UK (trade press, technically specific enough to treat as high-confidence)" },
-        { "fact": "East Kilbride South 275kV substation was also extended as part of the same original connection works", "status": "VERIFIED", "source": "Voltimum UK" },
-        { "fact": "For the Phase 2 extension (completed ~2012), SP Energy Networks built an additional new grid connection substation at Whitelee, installing three 275/33kV 120MVA ABB transformers, to connect an additional 270MW", "status": "VERIFIED (technically specific, primary-adjacent — ABB and SP Energy Networks project details)", "source": "ABB" },
-        { "fact": "CAPACITY (current spare/available at Whitelee substation)", "status": "UNKNOWN", "source": null },
-        { "fact": "Connection/queue position for the proposed repowering", "status": "UNKNOWN, but the absence itself is explicable by project stage, not a gap in research", "source": null },
-        { "fact": "ScottishPower's own repowering announcement explicitly states the project would make greater use of \"existing infrastructure,\" implying the developer's own working assumption is that repowering avoids a wholly new grid connection process", "status": "DEVELOPER CLAIM — UNVERIFIED, not independently confirmed by any grid operator source", "source": "ScottishPower; Modern Power Systems" }
+        {
+          "fact": "Whitelee substation: 275/33kV, built by SP Energy Networks (contractor: Cruickshanks), construction complete April 2007, ahead of the wind farm's 2008/2009 commissioning",
+          "status": "VERIFIED (specific, technical, dated)",
+          "source": "Voltimum UK (trade press, technically specific enough to treat as high-confidence)"
+        },
+        {
+          "fact": "East Kilbride South 275kV substation was also extended as part of the same original connection works",
+          "status": "VERIFIED",
+          "source": "Voltimum UK"
+        },
+        {
+          "fact": "For the Phase 2 extension (completed ~2012), SP Energy Networks built an additional new grid connection substation at Whitelee, installing three 275/33kV 120MVA ABB transformers, to connect an additional 270MW",
+          "status": "VERIFIED (technically specific, primary-adjacent — ABB and SP Energy Networks project details)",
+          "source": "ABB"
+        },
+        {
+          "fact": "CAPACITY (current spare/available at Whitelee substation)",
+          "status": "UNKNOWN",
+          "source": null
+        },
+        {
+          "fact": "Connection/queue position for the proposed repowering",
+          "status": "UNKNOWN, but the absence itself is explicable by project stage, not a gap in research",
+          "source": null
+        },
+        {
+          "fact": "ScottishPower's own repowering announcement explicitly states the project would make greater use of \"existing infrastructure,\" implying the developer's own working assumption is that repowering avoids a wholly new grid connection process",
+          "status": "DEVELOPER CLAIM — UNVERIFIED, not independently confirmed by any grid operator source",
+          "source": "ScottishPower; Modern Power Systems"
+        }
       ]
     },
     "power_generation": {
       "assets": [
-        { "asset": "Whitelee Wind Farm (current)", "technology": "Onshore wind, 215 turbines (Siemens/Alstom)", "capacity": "539 MW nameplate", "status": "Operational since May 2009 (Phase 1, 140 turbines, commissioned 2009; extended in two further phases to 215 turbines)", "distance": "On site", "source": "Wikipedia; Power Technology" },
-        { "asset": "Whitelee repowering (proposed)", "technology": "Onshore wind, 124 new turbines, ~250m height each", "capacity": "~1,000 MW nameplate (approximate doubling)", "status": "Pre-application; Energy Consents Unit; planning application expected Dec 2027; targeted operational 2035", "distance": "On site", "source": "ScottishPower (developer primary); reNEWS; Modern Power Systems" }
+        {
+          "asset": "Whitelee Wind Farm (current)",
+          "technology": "Onshore wind, 215 turbines (Siemens/Alstom)",
+          "capacity": "539 MW nameplate",
+          "status": "Operational since May 2009 (Phase 1, 140 turbines, commissioned 2009; extended in two further phases to 215 turbines)",
+          "distance": "On site",
+          "source": "Wikipedia; Power Technology"
+        },
+        {
+          "asset": "Whitelee repowering (proposed)",
+          "technology": "Onshore wind, 124 new turbines, ~250m height each",
+          "capacity": "~1,000 MW nameplate (approximate doubling)",
+          "status": "Pre-application; Energy Consents Unit; planning application expected Dec 2027; targeted operational 2035",
+          "distance": "On site",
+          "source": "ScottishPower (developer primary); reNEWS; Modern Power Systems"
+        }
       ],
       "notes": "Curtailment — conflicting figures, shown rather than averaged. An opinion letter published on a campaign site (No2NuclearPower, ~28 Jul 2026) states Whitelee has received \"more than £165 million in constraint payments to date,\" averaging almost £10m/year. This is SECONDARY-SOURCED from an opinion piece, not from NESO directly — the specific figure is plausible in scale given known Scotland-wide constraint costs, but is unverified against primary NESO BOA data this pass. The same letter states the pre-repowering turbine count as being reduced \"from 215 to 140\" — this conflicts with the developer's own, far more recent (22 Jul 2026) and far more specific figure of 124 turbines. Treating the developer's figure (124) as more reliable given its specificity and recency, but flagging the discrepancy rather than silently discarding the other source. A separate, independent trade-press source (Construction Review Online) notes explicitly that repowering-driven grid capacity increases would reduce compensation payments Whitelee currently receives for curtailment — an independent confirmation that curtailment is a live, ongoing issue at this site, without giving its own figure."
     },
     "planning": [
-      { "item": "Phase 3 Extension (2014 application)", "detail": "Section 36 application by ScottishPower Renewables for an extension immediately northwest of the existing wind farm, South of the B764, Eaglesham Moor", "status": "REFUSED — decision issued 19 Oct 2016, following a public inquiry, DPEA reporter case WIN-190-1", "source": "Directorate for Planning and Environmental Appeals (DPEA) — primary/regulatory source" },
-      { "item": "Repowering project (current)", "detail": "Proposals submitted to the Scottish Government's Energy Consents Unit at pre-application stage; full Section 36 planning application expected December 2027; construction targeted to begin ~2030; operational by 2035; to be delivered in three phases to maintain public access throughout", "status": "VERIFIED (multiple convergent primary/trade sources)", "source": "ScottishPower; Modern Power Systems; Construction Review Online" },
-      { "item": "Reason the 2016 refusal is relevant to the current proposal", "detail": "Not established this pass — the DPEA's stated reasons for refusal have not been found, only the outcome. This is a meaningful gap given a new, much larger proposal is now advancing at the same site.", "status": "UNKNOWN", "source": null }
+      {
+        "item": "Phase 3 Extension (2014 application)",
+        "detail": "Section 36 application by ScottishPower Renewables for an extension immediately northwest of the existing wind farm, South of the B764, Eaglesham Moor",
+        "status": "REFUSED — decision issued 19 Oct 2016, following a public inquiry, DPEA reporter case WIN-190-1",
+        "source": "Directorate for Planning and Environmental Appeals (DPEA) — primary/regulatory source"
+      },
+      {
+        "item": "Repowering project (current)",
+        "detail": "Proposals submitted to the Scottish Government's Energy Consents Unit at pre-application stage; full Section 36 planning application expected December 2027; construction targeted to begin ~2030; operational by 2035; to be delivered in three phases to maintain public access throughout",
+        "status": "VERIFIED (multiple convergent primary/trade sources)",
+        "source": "ScottishPower; Modern Power Systems; Construction Review Online"
+      },
+      {
+        "item": "Reason the 2016 refusal is relevant to the current proposal",
+        "detail": "Not established this pass — the DPEA's stated reasons for refusal have not been found, only the outcome. This is a meaningful gap given a new, much larger proposal is now advancing at the same site.",
+        "status": "UNKNOWN",
+        "source": null
+      }
     ],
     "connectivity": {
-      "fibre": { "text": "Not researched this pass.", "status": "UNKNOWN" },
-      "road": { "text": "Site accessed via the B764 and local moorland roads (inferred from the 2014 planning case location description, not independently confirmed as the primary access route).", "status": "INFERRED, NOT VERIFIED" },
-      "rail": { "text": "Not researched this pass.", "status": "UNKNOWN" },
-      "port": { "text": "Not applicable/not researched — no port relevance identified for this inland site.", "status": "N/A" }
+      "fibre": {
+        "text": "Not researched this pass.",
+        "status": "UNKNOWN"
+      },
+      "road": {
+        "text": "Site accessed via the B764 and local moorland roads (inferred from the 2014 planning case location description, not independently confirmed as the primary access route).",
+        "status": "INFERRED, NOT VERIFIED"
+      },
+      "rail": {
+        "text": "Not researched this pass.",
+        "status": "UNKNOWN"
+      },
+      "port": {
+        "text": "Not applicable/not researched — no port relevance identified for this inland site.",
+        "status": "N/A"
+      }
     },
     "water": {
-      "cooling_process_water": { "text": "Not researched this pass. No cooling/process water relevance identified — this is a wind generation asset, not a thermal or data-centre load, so water infrastructure is a lower-priority category here than for the proposed-load candidates in this batch.", "status": "UNKNOWN / NOT APPLICABLE (generation asset, not a thermal load)" }
+      "cooling_process_water": {
+        "text": "Not researched this pass. No cooling/process water relevance identified — this is a wind generation asset, not a thermal or data-centre load, so water infrastructure is a lower-priority category here than for the proposed-load candidates in this batch.",
+        "status": "UNKNOWN / NOT APPLICABLE (generation asset, not a thermal load)"
+      }
     },
     "community": {
       "developer_claims": [
@@ -86,31 +185,96 @@
     ]
   },
   "timeline": [
-    { "date": "Oct 2006", "event": "Construction begins", "source": "Power Technology" },
-    { "date": "Apr 2007", "event": "Original 275/33kV Whitelee substation construction complete", "source": "Voltimum UK" },
-    { "date": "Nov 2007", "event": "First turbine erected", "source": "Power Technology" },
-    { "date": "May 2009", "event": "Official switch-on, 140 turbines, 322 MW", "source": "Power Technology; ABB" },
-    { "date": "2011–2012", "event": "Phase 2 extension: new grid connection substation, three 275/33kV 120MVA transformers, +270MW, bringing total toward 539MW nameplate at 215 turbines", "source": "ABB; Wikipedia" },
-    { "date": "30 Oct 2014", "event": "Section 36 application submitted for Phase 3 Extension", "source": "DPEA" },
-    { "date": "19 Oct 2016", "event": "Phase 3 Extension refused following public inquiry", "source": "DPEA" },
-    { "date": "22 Jul 2026", "event": "ScottishPower/Iberdrola publicly announce repowering plans: 539MW→~1,000MW, £1.5bn/€1.8bn investment, 124 turbines at ~250m height, planning application expected Dec 2027, operational target 2035", "source": "ScottishPower; multiple trade press (reNEWS, Modern Power Systems, Construction Review Online, Global Energy World)" },
-    { "date": "~28 Jul 2026", "event": "Critical opinion letter published connecting Whitelee's curtailment history to the repowering announcement and to data-centre demand generally", "source": "No2NuclearPower" },
-    { "date": "3 Aug 2026 (6 days before this research)", "event": "Iberdrola's Spain-based press release repeats and confirms the repowering figures in EUR terms", "source": "EIN Presswire" }
+    {
+      "date": "Oct 2006",
+      "event": "Construction begins",
+      "source": "Power Technology"
+    },
+    {
+      "date": "Apr 2007",
+      "event": "Original 275/33kV Whitelee substation construction complete",
+      "source": "Voltimum UK"
+    },
+    {
+      "date": "Nov 2007",
+      "event": "First turbine erected",
+      "source": "Power Technology"
+    },
+    {
+      "date": "May 2009",
+      "event": "Official switch-on, 140 turbines, 322 MW",
+      "source": "Power Technology; ABB"
+    },
+    {
+      "date": "2011–2012",
+      "event": "Phase 2 extension: new grid connection substation, three 275/33kV 120MVA transformers, +270MW, bringing total toward 539MW nameplate at 215 turbines",
+      "source": "ABB; Wikipedia"
+    },
+    {
+      "date": "30 Oct 2014",
+      "event": "Section 36 application submitted for Phase 3 Extension",
+      "source": "DPEA"
+    },
+    {
+      "date": "19 Oct 2016",
+      "event": "Phase 3 Extension refused following public inquiry",
+      "source": "DPEA"
+    },
+    {
+      "date": "22 Jul 2026",
+      "event": "ScottishPower/Iberdrola publicly announce repowering plans: 539MW→~1,000MW, £1.5bn/€1.8bn investment, 124 turbines at ~250m height, planning application expected Dec 2027, operational target 2035",
+      "source": "ScottishPower; multiple trade press (reNEWS, Modern Power Systems, Construction Review Online, Global Energy World)"
+    },
+    {
+      "date": "~28 Jul 2026",
+      "event": "Critical opinion letter published connecting Whitelee's curtailment history to the repowering announcement and to data-centre demand generally",
+      "source": "No2NuclearPower"
+    },
+    {
+      "date": "3 Aug 2026 (6 days before this research)",
+      "event": "Iberdrola's Spain-based press release repeats and confirms the repowering figures in EUR terms",
+      "source": "EIN Presswire"
+    }
   ],
   "derived_data": [
-    { "claim": "Distance from Whitelee to Ravenscraig (KIB-0006)", "status": "DERIVED BY KILBRIDE — NOT CALCULATED. Ravenscraig's own coordinates remain unconfirmed from the KIB-0001–0010 batch pass." },
-    { "claim": "Distance from Whitelee substation to Whitelee visitor centre coordinates", "status": "DERIVED BY KILBRIDE — not meaningful to calculate without the substation's own precise coordinates (not sourced this pass, only its existence and specification)." },
-    { "claim": "All other distance/relationship metrics", "status": "NOT YET CALCULATED." }
+    {
+      "claim": "Distance from Whitelee to Ravenscraig (KIB-0006)",
+      "status": "DERIVED BY KILBRIDE — NOT CALCULATED. Ravenscraig's own coordinates remain unconfirmed from the KIB-0001–0010 batch pass."
+    },
+    {
+      "claim": "Distance from Whitelee substation to Whitelee visitor centre coordinates",
+      "status": "DERIVED BY KILBRIDE — not meaningful to calculate without the substation's own precise coordinates (not sourced this pass, only its existence and specification)."
+    },
+    {
+      "claim": "All other distance/relationship metrics",
+      "status": "NOT YET CALCULATED."
+    }
   ],
   "opportunities": [
     "The repowering project itself is the primary near-term development — a confirmed, developer-committed, well-financed (£1.5bn+) capacity expansion, not a speculative proposal.",
     "Curtailment-adjacent flexible demand or storage co-location: no confirmed proposal exists at Whitelee specifically (unlike Hunterston/Highview), but the site's own curtailment history and the developer's own acknowledgement that grid capacity constraints affect compensation suggest the underlying condition Kilbride's thesis is testing for is present here too. This is an inference from the evidence, not a claim made by any source."
   ],
   "constraints": [
-    { "constraint": "Prior refusal of a smaller expansion (Phase 3, 2016) at the same site, reasons not yet established", "type": "POTENTIAL CONSTRAINT for the current, much larger repowering — relevance unconfirmed without knowing the 2016 refusal grounds", "basis": "DPEA (outcome only)" },
-    { "constraint": "Restored peatland habitat (1,113 hectares, £4m SPR investment) on site", "type": "KNOWN CONSTRAINT/consideration — repowering construction will need to work around or through habitat SPR itself has publicly invested in restoring", "basis": "ScottishPower Renewables" },
-    { "constraint": "Naming collision with \"Whitelee Moor\" (Northumberland NNR/SSSI/SAC)", "type": "POTENTIAL DATA QUALITY CONSTRAINT for Kilbride itself — not a development risk, but a real risk of misattributing environmental designation data to the wrong site if not carefully disambiguated", "basis": "This research pass" },
-    { "constraint": "Grid connection basis for the repowered ~1,000MW capacity", "type": "POTENTIAL CONSTRAINT — developer implies reuse of existing infrastructure but this is unverified against any grid operator source", "basis": "ScottishPower (developer claim)" }
+    {
+      "constraint": "Prior refusal of a smaller expansion (Phase 3, 2016) at the same site, reasons not yet established",
+      "type": "POTENTIAL CONSTRAINT for the current, much larger repowering — relevance unconfirmed without knowing the 2016 refusal grounds",
+      "basis": "DPEA (outcome only)"
+    },
+    {
+      "constraint": "Restored peatland habitat (1,113 hectares, £4m SPR investment) on site",
+      "type": "KNOWN CONSTRAINT/consideration — repowering construction will need to work around or through habitat SPR itself has publicly invested in restoring",
+      "basis": "ScottishPower Renewables"
+    },
+    {
+      "constraint": "Naming collision with \"Whitelee Moor\" (Northumberland NNR/SSSI/SAC)",
+      "type": "POTENTIAL DATA QUALITY CONSTRAINT for Kilbride itself — not a development risk, but a real risk of misattributing environmental designation data to the wrong site if not carefully disambiguated",
+      "basis": "This research pass"
+    },
+    {
+      "constraint": "Grid connection basis for the repowered ~1,000MW capacity",
+      "type": "POTENTIAL CONSTRAINT — developer implies reuse of existing infrastructure but this is unverified against any grid operator source",
+      "basis": "ScottishPower (developer claim)"
+    }
   ],
   "intelligence_summary": {
     "what_we_know": [
@@ -137,20 +301,141 @@
     "overall_confidence": "MEDIUM-HIGH. Grid, generation, and the repowering announcement are all strongly and independently corroborated. The two weakest points — verified curtailment payment figures and the 2016 refusal rationale — are specific, addressable gaps rather than general uncertainty."
   },
   "sources": [
-    { "source_id": "S1", "title": "Whitelee Wind Farm", "organisation": "Wikipedia", "date": "ongoing", "classification": "Secondary", "claims_supported": "Coordinates, capacity, ownership, turbine count", "url": null },
-    { "source_id": "S2", "title": "Cruickshanks secures Whitelee connection substation", "organisation": "Voltimum UK", "date": "~2006", "classification": "Secondary (trade press, technically specific)", "claims_supported": "Original substation spec, East Kilbride South link", "url": null },
-    { "source_id": "S3", "title": "ABB grid transformers… extension of Europe's largest onshore windfarm", "organisation": "ABB", "date": "~2011", "classification": "Primary (equipment supplier on the project)", "claims_supported": "Phase 2 extension substation/transformer detail", "url": null },
-    { "source_id": "S4", "title": "The Whitelee Wind Farm Project, Scotland", "organisation": "Power Technology", "date": "2020 (republished)", "classification": "Secondary", "claims_supported": "Construction timeline, turbine specs", "url": null },
-    { "source_id": "S5", "title": "WIN-190-1 (Section 36 Wind Farm & Section 37) case record", "organisation": "Directorate for Planning and Environmental Appeals (DPEA)", "date": "2014–2016", "classification": "Primary (regulator)", "claims_supported": "Phase 3 Extension application and refusal", "url": null },
-    { "source_id": "S6", "title": "Wind Constraints (letter)", "organisation": "No2NuclearPower", "date": "~28 Jul 2026", "classification": "Secondary (opinion/campaign)", "claims_supported": "Constraint payment figure (£165m), pre-repowering turbine count (disputed)", "url": null },
-    { "source_id": "S7", "title": "ScottishPower announces plans to repower Whitelee wind farm", "organisation": "Renewable Energy Magazine", "date": "22 Jul 2026", "classification": "Secondary (trade press)", "claims_supported": "Investment figure, community benefit, timeline", "url": null },
-    { "source_id": "S8", "title": "ScottishPower announces plans to repower Whitelee", "organisation": "Energy Global", "date": "22 Jul 2026", "classification": "Secondary (trade press)", "claims_supported": "GVA figure, timeline", "url": null },
-    { "source_id": "S9", "title": "Iberdrola plans to repower Whitelee…", "organisation": "EIN Presswire (Iberdrola)", "date": "3 Aug 2026", "classification": "Primary (parent-company release)", "claims_supported": "EUR investment figure, capacity target", "url": null },
-    { "source_id": "S10", "title": "Whitelee Wind Farm Set for £1.5 Billion Expansion", "organisation": "Construction Review Online", "date": "~Jul 2026", "classification": "Secondary (trade press)", "claims_supported": "Curtailment-reduction link, turbine replacement framing", "url": null },
-    { "source_id": "S11", "title": "Whitelee wind farm set for £1.5bn repowering boost", "organisation": "Modern Power Systems", "date": "22 Jul 2026", "classification": "Secondary (trade press)", "claims_supported": "124-turbine figure, site area (83km²), phased construction", "url": null },
-    { "source_id": "S12", "title": "Plans to repower iconic Whitelee", "organisation": "ScottishPower (own site)", "date": "22 Jul 2026", "classification": "Primary (developer)", "claims_supported": "Official announcement — all key figures", "url": null },
-    { "source_id": "S13", "title": "ScottishPower unveils 1GW Whitelee repowering plan", "organisation": "reNEWS", "date": "22 Jul 2026", "classification": "Secondary (trade press)", "claims_supported": "CEO quote, community ownership/fund detail, ScottishPower financials", "url": null },
-    { "source_id": "S14", "title": "Milestone in Peatland Restoration at Whitelee Windfarm", "organisation": "ScottishPower Renewables (own site)", "date": "undated (recent)", "classification": "Primary (developer)", "claims_supported": "Peatland restoration area, cost, carbon storage, award", "url": null },
-    { "source_id": "S15", "title": "Whitelee Moor (Northumberland Wildlife Trust reserve)", "organisation": "Wikipedia; NWT", "date": "ongoing", "classification": "Secondary", "claims_supported": "Used only to establish this is a DIFFERENT site — not a source for Whitelee Wind Farm facts", "url": null }
+    {
+      "source_id": "S1",
+      "title": "Whitelee Wind Farm",
+      "organisation": "Wikipedia",
+      "date": "ongoing",
+      "classification": "Secondary",
+      "claims_supported": "Coordinates, capacity, ownership, turbine count",
+      "url": "https://en.wikipedia.org/wiki/Whitelee_Wind_Farm"
+    },
+    {
+      "source_id": "S2",
+      "title": "Cruickshanks secures Whitelee connection substation",
+      "organisation": "Voltimum UK",
+      "date": "~2006",
+      "classification": "Secondary (trade press, technically specific)",
+      "claims_supported": "Original substation spec, East Kilbride South link",
+      "url": "https://www.voltimum.co.uk/news/cruickshanks-secures-whitelee"
+    },
+    {
+      "source_id": "S3",
+      "title": "ABB grid transformers… extension of Europe's largest onshore windfarm",
+      "organisation": "ABB",
+      "date": "~2011",
+      "classification": "Primary (equipment supplier on the project)",
+      "claims_supported": "Phase 2 extension substation/transformer detail",
+      "url": "https://new.abb.com/news/detail/49792/abb-grid-transformers-to-provide-new-connection-for-extension-of-europes-largest-onshore-windfarm"
+    },
+    {
+      "source_id": "S4",
+      "title": "The Whitelee Wind Farm Project, Scotland",
+      "organisation": "Power Technology",
+      "date": "2020 (republished)",
+      "classification": "Secondary",
+      "claims_supported": "Construction timeline, turbine specs",
+      "url": "https://www.power-technology.com/projects/whiteleewindfarm/"
+    },
+    {
+      "source_id": "S5",
+      "title": "WIN-190-1 (Section 36 Wind Farm & Section 37) case record",
+      "organisation": "Directorate for Planning and Environmental Appeals (DPEA)",
+      "date": "2014–2016",
+      "classification": "Primary (regulator)",
+      "claims_supported": "Phase 3 Extension application and refusal",
+      "url": "https://www.dpea.scotland.gov.uk/CaseDetails.aspx?id=115381"
+    },
+    {
+      "source_id": "S6",
+      "title": "Wind Constraints (letter)",
+      "organisation": "No2NuclearPower",
+      "date": "~28 Jul 2026",
+      "classification": "Secondary (opinion/campaign)",
+      "claims_supported": "Constraint payment figure (£165m), pre-repowering turbine count (disputed)",
+      "url": "https://www.no2nuclearpower.org.uk/news/wind-constraints-28-7-26/"
+    },
+    {
+      "source_id": "S7",
+      "title": "ScottishPower announces plans to repower Whitelee wind farm",
+      "organisation": "Renewable Energy Magazine",
+      "date": "22 Jul 2026",
+      "classification": "Secondary (trade press)",
+      "claims_supported": "Investment figure, community benefit, timeline",
+      "url": "https://www.renewableenergymagazine.com/wind/scottishpower-announces-plans-to-repower-whitelee-wind-20260722"
+    },
+    {
+      "source_id": "S8",
+      "title": "ScottishPower announces plans to repower Whitelee",
+      "organisation": "Energy Global",
+      "date": "22 Jul 2026",
+      "classification": "Secondary (trade press)",
+      "claims_supported": "GVA figure, timeline",
+      "url": "https://www.energyglobal.com/wind/22072026/scottishpower-announces-plans-to-repower-whitelee/amp/",
+      "url_confidence_note": "URL confidence: medium — AMP variant of the page; canonical URL not independently confirmed."
+    },
+    {
+      "source_id": "S9",
+      "title": "Iberdrola plans to repower Whitelee…",
+      "organisation": "EIN Presswire (Iberdrola)",
+      "date": "3 Aug 2026",
+      "classification": "Primary (parent-company release)",
+      "claims_supported": "EUR investment figure, capacity target",
+      "url": "https://www.einpresswire.com/article/931369472/iberdrola-plans-to-repower-whitelee-to-double-its-wind-power-capacity-through-a-1-8-billion-investment"
+    },
+    {
+      "source_id": "S10",
+      "title": "Whitelee Wind Farm Set for £1.5 Billion Expansion",
+      "organisation": "Construction Review Online",
+      "date": "~Jul 2026",
+      "classification": "Secondary (trade press)",
+      "claims_supported": "Curtailment-reduction link, turbine replacement framing",
+      "url": "https://constructionreviewonline.com/whitelee-wind-farm-set-for-1-5-billion-expansion-in-scotland/"
+    },
+    {
+      "source_id": "S11",
+      "title": "Whitelee wind farm set for £1.5bn repowering boost",
+      "organisation": "Modern Power Systems",
+      "date": "22 Jul 2026",
+      "classification": "Secondary (trade press)",
+      "claims_supported": "124-turbine figure, site area (83km²), phased construction",
+      "url": "https://www.modernpowersystems.com/news/whitelee-wind-farm-set-for-1-5bn-repowering-boost/"
+    },
+    {
+      "source_id": "S12",
+      "title": "Plans to repower iconic Whitelee",
+      "organisation": "ScottishPower (own site)",
+      "date": "22 Jul 2026",
+      "classification": "Primary (developer)",
+      "claims_supported": "Official announcement — all key figures",
+      "url": "https://www.scottishpower.com/w/plans-to-repower-iconic-whitelee-the-uk-s-largest-onshore-windfarm"
+    },
+    {
+      "source_id": "S13",
+      "title": "ScottishPower unveils 1GW Whitelee repowering plan",
+      "organisation": "reNEWS",
+      "date": "22 Jul 2026",
+      "classification": "Secondary (trade press)",
+      "claims_supported": "CEO quote, community ownership/fund detail, ScottishPower financials",
+      "url": "https://www.renews.biz/onshore-wind/scottishpower-unveils-whitelee-repowering-plan/"
+    },
+    {
+      "source_id": "S14",
+      "title": "Milestone in Peatland Restoration at Whitelee Windfarm",
+      "organisation": "ScottishPower Renewables (own site)",
+      "date": "undated (recent)",
+      "classification": "Primary (developer)",
+      "claims_supported": "Peatland restoration area, cost, carbon storage, award",
+      "url": "https://www.scottishpowerrenewables.com/w/milestone-in-peatland-restoration-at-whitelee-windfarm"
+    },
+    {
+      "source_id": "S15",
+      "title": "Whitelee Moor (Northumberland Wildlife Trust reserve)",
+      "organisation": "Wikipedia; NWT",
+      "date": "ongoing",
+      "classification": "Secondary",
+      "claims_supported": "Used only to establish this is a DIFFERENT site — not a source for Whitelee Wind Farm facts",
+      "url": "https://en.wikipedia.org/wiki/Whitelee_Moor"
+    }
   ]
 }

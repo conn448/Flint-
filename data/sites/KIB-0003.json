@@ -15,12 +15,36 @@
     "region": "Inverclyde"
   },
   "coordinates": {
-    "primary": { "lat": 55.9295, "lng": -4.8271, "label": "Former IBM railway station (on/adjacent to the site)" },
+    "primary": {
+      "lat": 55.9295,
+      "lng": -4.8271,
+      "label": "Former IBM railway station (on/adjacent to the site)"
+    },
     "points": [
-      { "label": "Spango Valley (general area, OS grid reference NS 2332 7441)", "lat": null, "lng": null, "status": "REFERENCED BY GRID REFERENCE, NOT LAT/LNG" },
-      { "label": "Former IBM railway station (on/adjacent to site)", "lat": 55.9295, "lng": -4.8271, "status": "VERIFIED" },
-      { "label": "Precise data centre / BESS building footprint", "lat": null, "lng": null, "status": "UNKNOWN" },
-      { "label": "Greenock West railway station (nearest currently-operating station)", "lat": 55.9473, "lng": -4.7679, "status": "VERIFIED" }
+      {
+        "label": "Spango Valley (general area, OS grid reference NS 2332 7441)",
+        "lat": null,
+        "lng": null,
+        "status": "REFERENCED BY GRID REFERENCE, NOT LAT/LNG"
+      },
+      {
+        "label": "Former IBM railway station (on/adjacent to site)",
+        "lat": 55.9295,
+        "lng": -4.8271,
+        "status": "VERIFIED"
+      },
+      {
+        "label": "Precise data centre / BESS building footprint",
+        "lat": null,
+        "lng": null,
+        "status": "UNKNOWN"
+      },
+      {
+        "label": "Greenock West railway station (nearest currently-operating station)",
+        "lat": 55.9473,
+        "lng": -4.7679,
+        "status": "VERIFIED"
+      }
     ]
   },
   "site_area": {
@@ -37,46 +61,145 @@
   "why_it_matters": "This is the cleanest natural experiment in the batch for testing whether a failed conventional development (housing) on a brownfield site converts cleanly into a data centre proposal, and for observing a live, low-friction Scottish planning process in near-real-time via the developer's own public consultation records — including actual (if thin) community feedback data, something absent from most other candidates in this batch.",
   "sections": {
     "land": [
-      { "fact": "IBM operated a factory at this site from 1954 (typewriters and office equipment, later PCs and a call centre)", "status": "VERIFIED", "source": "DCD; Wikipedia (Spango Valley)" },
-      { "fact": "IBM's exit date is given inconsistently: \"fully exited by 2016\" (DCD) vs. \"IBM left the site in 2017\" (Inverclyde Now)", "status": "CONFLICTING SOURCES — not resolved this pass", "source": "DCD; Inverclyde Now" },
-      { "fact": "Buildings demolished and site cleared for redevelopment by 2020", "status": "VERIFIED", "source": "DCD" },
-      { "fact": "A residential-led mixed-use scheme (Easdale/Advance Construction, 450 houses applied for) went to Inverclyde Council's planning board, which voted 5–4 to approve a reduced scheme of 270 houses — a 40% cut from what was applied for", "status": "VERIFIED (specific vote count and figures, converging sources)", "source": "Inverclyde Now (\"EASDALES 'Bitterly Disappointed'…\", ~Mar 2022)" },
-      { "fact": "The Easdales publicly stated the reduced-scale scheme risked no longer being \"economically viable\"; the housing scheme was subsequently and explicitly pulled (not merely \"stalled\") — described by Deadline News as the Easdales \"backtracking\" on a \"£100m housing\" plan", "status": "VERIFIED", "source": "Inverclyde Now (2022); Deadline News (29 May 2026)" },
-      { "fact": "Site is designated a \"Priority Place\" in the adopted Inverclyde Local Development Plan (LDP), Schedule 2 (Spango Valley), supporting mixed use including residential, industrial, business, and appropriate renewable energy uses", "status": "VERIFIED (developer's planning statement summary, characterizing an actual adopted policy document — treated as reliable but not independently re-read from the LDP itself this pass)", "source": "Slate Island Developments (consultation site)" },
-      { "fact": "Spango Burn, a small watercourse, runs along the valley floor, historically channelised/straightened", "status": "VERIFIED", "source": "Wikipedia" }
+      {
+        "fact": "IBM operated a factory at this site from 1954 (typewriters and office equipment, later PCs and a call centre)",
+        "status": "VERIFIED",
+        "source": "DCD; Wikipedia (Spango Valley)"
+      },
+      {
+        "fact": "IBM's exit date is given inconsistently: \"fully exited by 2016\" (DCD) vs. \"IBM left the site in 2017\" (Inverclyde Now)",
+        "status": "CONFLICTING SOURCES — not resolved this pass",
+        "source": "DCD; Inverclyde Now"
+      },
+      {
+        "fact": "Buildings demolished and site cleared for redevelopment by 2020",
+        "status": "VERIFIED",
+        "source": "DCD"
+      },
+      {
+        "fact": "A residential-led mixed-use scheme (Easdale/Advance Construction, 450 houses applied for) went to Inverclyde Council's planning board, which voted 5–4 to approve a reduced scheme of 270 houses — a 40% cut from what was applied for",
+        "status": "VERIFIED (specific vote count and figures, converging sources)",
+        "source": "Inverclyde Now (\"EASDALES 'Bitterly Disappointed'…\", ~Mar 2022)"
+      },
+      {
+        "fact": "The Easdales publicly stated the reduced-scale scheme risked no longer being \"economically viable\"; the housing scheme was subsequently and explicitly pulled (not merely \"stalled\") — described by Deadline News as the Easdales \"backtracking\" on a \"£100m housing\" plan",
+        "status": "VERIFIED",
+        "source": "Inverclyde Now (2022); Deadline News (29 May 2026)"
+      },
+      {
+        "fact": "Site is designated a \"Priority Place\" in the adopted Inverclyde Local Development Plan (LDP), Schedule 2 (Spango Valley), supporting mixed use including residential, industrial, business, and appropriate renewable energy uses",
+        "status": "VERIFIED (developer's planning statement summary, characterizing an actual adopted policy document — treated as reliable but not independently re-read from the LDP itself this pass)",
+        "source": "Slate Island Developments (consultation site)"
+      },
+      {
+        "fact": "Spango Burn, a small watercourse, runs along the valley floor, historically channelised/straightened",
+        "status": "VERIFIED",
+        "source": "Wikipedia"
+      }
     ],
     "grid": {
       "narrative": "CAPACITY: UNKNOWN. No substation name, voltage, connection point, or capacity figure was found for this site in this research pass, despite specific searching — this is a genuine gap in the public record accessible to the researcher, not merely an unresearched category. The developer's own site describes the BESS as intended to \"store surplus energy from the National Grid during off-peak hours\" and explicitly frames co-location as a way to \"ease pressure on the grid network,\" but gives no connection point or capacity figure (DEVELOPER CLAIM — UNVERIFIED, and notably vague even as a claim). Historical context: the A78 (then A742) through Spango Valley was upgraded to dual carriageway standard in the early 1980s specifically to serve traffic to the IBM complex and the nearby Inverkip Power Station — indicating this corridor has hosted major electricity infrastructure before, though Inverkip Power Station itself has since been demolished and is not a current asset (VERIFIED, Wikipedia).",
       "facts": [
-        { "fact": "Substation name / voltage / connection point / available capacity for the proposed data centre + BESS", "status": "UNKNOWN", "source": null },
-        { "fact": "BESS framed by developer as storing \"surplus energy from the National Grid during off-peak hours\" and easing \"pressure on the grid network\"", "status": "DEVELOPER CLAIM — UNVERIFIED, no connection point or capacity figure given", "source": "Slate Island Developments" }
+        {
+          "fact": "Substation name / voltage / connection point / available capacity for the proposed data centre + BESS",
+          "status": "UNKNOWN",
+          "source": null
+        },
+        {
+          "fact": "BESS framed by developer as storing \"surplus energy from the National Grid during off-peak hours\" and easing \"pressure on the grid network\"",
+          "status": "DEVELOPER CLAIM — UNVERIFIED, no connection point or capacity figure given",
+          "source": "Slate Island Developments"
+        }
       ]
     },
     "power_generation": {
       "assets": [
-        { "asset": "Proposed BESS", "technology": "Battery Energy Storage System", "capacity": "c.99MW capacity, co-located adjacent to the proposed data centre, to be determined via Section 36 application to the Scottish Government Energy Consents Unit", "status": "Pre-application", "distance": "On site", "source": "VERIFIED (specific, consistent figure across the developer's own site and independent trade press) — Slate Island Developments; DCD" },
-        { "asset": "Inverkip Power Station (historical, demolished)", "technology": "Former major power station, no longer extant", "capacity": "—", "status": "Demolished, not a current asset", "distance": "Nearby (historical)", "source": "VERIFIED — Wikipedia" }
+        {
+          "asset": "Proposed BESS",
+          "technology": "Battery Energy Storage System",
+          "capacity": "c.99MW capacity, co-located adjacent to the proposed data centre, to be determined via Section 36 application to the Scottish Government Energy Consents Unit",
+          "status": "Pre-application",
+          "distance": "On site",
+          "source": "VERIFIED (specific, consistent figure across the developer's own site and independent trade press) — Slate Island Developments; DCD"
+        },
+        {
+          "asset": "Inverkip Power Station (historical, demolished)",
+          "technology": "Former major power station, no longer extant",
+          "capacity": "—",
+          "status": "Demolished, not a current asset",
+          "distance": "Nearby (historical)",
+          "source": "VERIFIED — Wikipedia"
+        }
       ],
       "notes": "Data centre's own power demand: not disclosed by the developer in any source found this pass. UNKNOWN."
     },
     "planning": [
-      { "item": "Two separate, parallel applications", "detail": "Data centre: Major Planning Application under the Town & Country Planning (Scotland) Act 1997, decided by Inverclyde Council. BESS: Section 36 application under the Electricity Act 1989, decided by the Scottish Government via the Energy Consents Unit.", "status": "VERIFIED — an important structural fact: these are two different consenting regimes with two different decision-makers for one physically co-located project", "source": "Slate Island Developments (consultation site)" },
-      { "item": "Proposal of Application Notice (PAN)", "detail": "Submitted to Inverclyde Council, elected members, and the community council, ahead of the Major Planning Application", "status": "VERIFIED", "source": "Slate Island Developments" },
-      { "item": "Public consultation events", "detail": "First exhibition 24 March [2026]; online interactive event 26 March; public drop-in at Branchton Community Centre, Greenock, 23 April, 4–8pm", "status": "VERIFIED", "source": "Slate Island Developments; Inverclyde Now" },
-      { "item": "Planning policy basis cited by developer", "detail": "LDP Policy 4 (supports energy generation/storage infrastructure that reduces greenhouse gas production); LDP has no specific data centre policy but Schedule 2 (Spango Valley \"Priority Place\") supports mixed business/industrial/storage/distribution use; NPF4 Policy 11(a) broadly supports renewable/low-carbon/zero-emissions technology", "status": "VERIFIED (developer's characterization of policy, not independently cross-checked against the primary LDP/NPF4 documents this pass)", "source": "Slate Island Developments" },
-      { "item": "Target submission date", "detail": "Developer \"hopes\" to submit the data centre application by end of [2026] (per DCD, reporting Jun 2026)", "status": "DEVELOPER CLAIM — UNVERIFIED / aspirational", "source": "DCD" }
+      {
+        "item": "Two separate, parallel applications",
+        "detail": "Data centre: Major Planning Application under the Town & Country Planning (Scotland) Act 1997, decided by Inverclyde Council. BESS: Section 36 application under the Electricity Act 1989, decided by the Scottish Government via the Energy Consents Unit.",
+        "status": "VERIFIED — an important structural fact: these are two different consenting regimes with two different decision-makers for one physically co-located project",
+        "source": "Slate Island Developments (consultation site)"
+      },
+      {
+        "item": "Proposal of Application Notice (PAN)",
+        "detail": "Submitted to Inverclyde Council, elected members, and the community council, ahead of the Major Planning Application",
+        "status": "VERIFIED",
+        "source": "Slate Island Developments"
+      },
+      {
+        "item": "Public consultation events",
+        "detail": "First exhibition 24 March [2026]; online interactive event 26 March; public drop-in at Branchton Community Centre, Greenock, 23 April, 4–8pm",
+        "status": "VERIFIED",
+        "source": "Slate Island Developments; Inverclyde Now"
+      },
+      {
+        "item": "Planning policy basis cited by developer",
+        "detail": "LDP Policy 4 (supports energy generation/storage infrastructure that reduces greenhouse gas production); LDP has no specific data centre policy but Schedule 2 (Spango Valley \"Priority Place\") supports mixed business/industrial/storage/distribution use; NPF4 Policy 11(a) broadly supports renewable/low-carbon/zero-emissions technology",
+        "status": "VERIFIED (developer's characterization of policy, not independently cross-checked against the primary LDP/NPF4 documents this pass)",
+        "source": "Slate Island Developments"
+      },
+      {
+        "item": "Target submission date",
+        "detail": "Developer \"hopes\" to submit the data centre application by end of [2026] (per DCD, reporting Jun 2026)",
+        "status": "DEVELOPER CLAIM — UNVERIFIED / aspirational",
+        "source": "DCD"
+      }
     ],
     "connectivity": {
-      "fibre": { "text": "Not found this pass.", "status": "UNKNOWN" },
-      "road": { "text": "A78 (Inverkip Road), a trunk road/dual carriageway since the early 1980s, runs directly past/through the site.", "status": "VERIFIED" },
-      "rail": { "text": "A dedicated IBM railway station (unadvertised halt from 1978, publicly advertised from 1986) served the site directly, on the Inverclyde Line. Its current status is \"services suspended,\" not closed — last used 8 December 2018. Passenger numbers had collapsed in the years before suspension: 47,376 (2014/15) → 22,016 → 6,032 → 768 → 506 (2018/19), tracking the site's industrial decline. Because the status is \"suspended\" rather than formally closed, reopening as part of a new development is a materially different (and easier) proposition than building a new station. Nearest currently-operating station: Greenock West, ScotRail, Inverclyde Line.", "status": "VERIFIED (Office of Rail and Road passenger data via Wikipedia)" },
-      "port": { "text": "Not researched this pass — Greenock has significant port infrastructure (Clydeport) but no specific link to this site was found or assumed.", "status": "UNKNOWN" }
+      "fibre": {
+        "text": "Not found this pass.",
+        "status": "UNKNOWN"
+      },
+      "road": {
+        "text": "A78 (Inverkip Road), a trunk road/dual carriageway since the early 1980s, runs directly past/through the site.",
+        "status": "VERIFIED"
+      },
+      "rail": {
+        "text": "A dedicated IBM railway station (unadvertised halt from 1978, publicly advertised from 1986) served the site directly, on the Inverclyde Line. Its current status is \"services suspended,\" not closed — last used 8 December 2018. Passenger numbers had collapsed in the years before suspension: 47,376 (2014/15) → 22,016 → 6,032 → 768 → 506 (2018/19), tracking the site's industrial decline. Because the status is \"suspended\" rather than formally closed, reopening as part of a new development is a materially different (and easier) proposition than building a new station. Nearest currently-operating station: Greenock West, ScotRail, Inverclyde Line.",
+        "status": "VERIFIED (Office of Rail and Road passenger data via Wikipedia)"
+      },
+      "port": {
+        "text": "Not researched this pass — Greenock has significant port infrastructure (Clydeport) but no specific link to this site was found or assumed.",
+        "status": "UNKNOWN"
+      }
     },
     "water": {
-      "usable_permitted_supply": { "text": "Not disclosed by the developer, not found independently.", "status": "UNKNOWN" },
-      "geographic_proximity": { "text": "Spango Burn runs through the valley (a minor watercourse, not evidence of industrial water availability).", "status": "VERIFIED (existence of watercourse only, not evidence of supply)" },
-      "flood_risk": { "text": "Not researched this pass.", "status": "UNKNOWN" },
-      "independent_flag": { "text": "A local councillor (McMillan, quoted supportively overall) explicitly named \"extra energy and water requirements\" as one of the \"hurdles to navigate\" for this proposal — an elected official's own characterization, not a developer claim, and the closest thing to an independent water-related flag found this pass.", "status": "SECONDARY-SOURCED (news interview)" }
+      "usable_permitted_supply": {
+        "text": "Not disclosed by the developer, not found independently.",
+        "status": "UNKNOWN"
+      },
+      "geographic_proximity": {
+        "text": "Spango Burn runs through the valley (a minor watercourse, not evidence of industrial water availability).",
+        "status": "VERIFIED (existence of watercourse only, not evidence of supply)"
+      },
+      "flood_risk": {
+        "text": "Not researched this pass.",
+        "status": "UNKNOWN"
+      },
+      "independent_flag": {
+        "text": "A local councillor (McMillan, quoted supportively overall) explicitly named \"extra energy and water requirements\" as one of the \"hurdles to navigate\" for this proposal — an elected official's own characterization, not a developer claim, and the closest thing to an independent water-related flag found this pass.",
+        "status": "SECONDARY-SOURCED (news interview)"
+      }
     },
     "community": {
       "independent_evidence": [
@@ -96,23 +219,81 @@
     ]
   },
   "timeline": [
-    { "date": "1954", "event": "IBM opens factory in Spango Valley", "source": "DCD" },
-    { "date": "1978", "event": "IBM railway halt opens (unadvertised)", "source": "Wikipedia" },
-    { "date": "Early 1980s", "event": "A742→A78 upgraded to dual carriageway/trunk road to serve IBM and Inverkip Power Station traffic", "source": "Wikipedia" },
-    { "date": "1986", "event": "IBM station becomes publicly advertised", "source": "Wikipedia" },
-    { "date": "2016 or 2017", "event": "IBM exits the site (date conflicts between sources)", "source": "DCD; Inverclyde Now" },
-    { "date": "by 2020", "event": "Site fully cleared/demolished", "source": "DCD" },
-    { "date": "~Feb/Mar 2022", "event": "Inverclyde Council planning board votes 5–4 to approve a reduced, 270-home scheme (down from 450 applied for); Easdales publicly express disappointment", "source": "Inverclyde Now" },
-    { "date": "8 Dec 2018", "event": "Last recorded use of IBM railway station before services suspended", "source": "Wikipedia/ORR" },
-    { "date": "~Mar 2026", "event": "Public exhibitions (24th) and online event (26th) for data centre/BESS proposal", "source": "Slate Island Developments" },
-    { "date": "23 Apr 2026", "event": "Public drop-in consultation, Branchton Community Centre", "source": "Slate Island Developments; Inverclyde Now" },
-    { "date": "~28 Apr 2026", "event": "Consultation feedback summary published (4 responses, all supportive)", "source": "Slate Island Developments" },
-    { "date": "29 May 2026", "event": "Deadline News reports Easdales have pulled the £100m housing plan in favour of the data centre proposal", "source": "Deadline News" },
-    { "date": "18 Jun 2026", "event": "DCD reports developer hopes to submit data centre planning application \"by end of the year\"", "source": "DCD" }
+    {
+      "date": "1954",
+      "event": "IBM opens factory in Spango Valley",
+      "source": "DCD"
+    },
+    {
+      "date": "1978",
+      "event": "IBM railway halt opens (unadvertised)",
+      "source": "Wikipedia"
+    },
+    {
+      "date": "Early 1980s",
+      "event": "A742→A78 upgraded to dual carriageway/trunk road to serve IBM and Inverkip Power Station traffic",
+      "source": "Wikipedia"
+    },
+    {
+      "date": "1986",
+      "event": "IBM station becomes publicly advertised",
+      "source": "Wikipedia"
+    },
+    {
+      "date": "2016 or 2017",
+      "event": "IBM exits the site (date conflicts between sources)",
+      "source": "DCD; Inverclyde Now"
+    },
+    {
+      "date": "by 2020",
+      "event": "Site fully cleared/demolished",
+      "source": "DCD"
+    },
+    {
+      "date": "~Feb/Mar 2022",
+      "event": "Inverclyde Council planning board votes 5–4 to approve a reduced, 270-home scheme (down from 450 applied for); Easdales publicly express disappointment",
+      "source": "Inverclyde Now"
+    },
+    {
+      "date": "8 Dec 2018",
+      "event": "Last recorded use of IBM railway station before services suspended",
+      "source": "Wikipedia/ORR"
+    },
+    {
+      "date": "~Mar 2026",
+      "event": "Public exhibitions (24th) and online event (26th) for data centre/BESS proposal",
+      "source": "Slate Island Developments"
+    },
+    {
+      "date": "23 Apr 2026",
+      "event": "Public drop-in consultation, Branchton Community Centre",
+      "source": "Slate Island Developments; Inverclyde Now"
+    },
+    {
+      "date": "~28 Apr 2026",
+      "event": "Consultation feedback summary published (4 responses, all supportive)",
+      "source": "Slate Island Developments"
+    },
+    {
+      "date": "29 May 2026",
+      "event": "Deadline News reports Easdales have pulled the £100m housing plan in favour of the data centre proposal",
+      "source": "Deadline News"
+    },
+    {
+      "date": "18 Jun 2026",
+      "event": "DCD reports developer hopes to submit data centre planning application \"by end of the year\"",
+      "source": "DCD"
+    }
   ],
   "derived_data": [
-    { "claim": "Distance from site to nearest operational rail station (Greenock West)", "status": "DERIVED BY KILBRIDE — approximate only, based on general Spango Valley OS grid reference and Greenock West's coordinates, both known only at area-level precision for the development site itself. Not calculated to a reliable figure this pass, pending confirmed building-footprint coordinates." },
-    { "claim": "All other distance metrics (nearest substation, nearest generation asset, nearest fibre)", "status": "NOT YET CALCULATED — inputs unavailable." }
+    {
+      "claim": "Distance from site to nearest operational rail station (Greenock West)",
+      "status": "DERIVED BY KILBRIDE — approximate only, based on general Spango Valley OS grid reference and Greenock West's coordinates, both known only at area-level precision for the development site itself. Not calculated to a reliable figure this pass, pending confirmed building-footprint coordinates."
+    },
+    {
+      "claim": "All other distance metrics (nearest substation, nearest generation asset, nearest fibre)",
+      "status": "NOT YET CALCULATED — inputs unavailable."
+    }
   ],
   "opportunities": [
     "Brownfield reuse of an already-cleared, already-serviced-by-road industrial site with a recent (if abandoned) planning history — lower land-assembly risk than a greenfield proposal.",
@@ -120,10 +301,26 @@
     "BESS co-location with a stated (though unconfirmed) grid-support rationale."
   ],
   "constraints": [
-    { "constraint": "No disclosed data centre MW demand or grid connection capacity", "type": "KNOWN CONSTRAINT (a genuine information gap in the developer's own published materials, not just this research pass)", "basis": "Slate Island Developments; DCD" },
-    { "constraint": "Very low community consultation response (n=4)", "type": "POTENTIAL CONSTRAINT for Kilbride's own confidence in \"community support\" framing — should not be over-read as representative", "basis": "This research pass" },
-    { "constraint": "Third-party data centre directories (DataCenterMap.com, ColoMap) already listing the unbuilt, pre-application site as a quotable, operating colocation facility (\"Spango Valley DCH1\")", "type": "POTENTIAL DATA QUALITY CONSTRAINT — a real, external example of exactly the kind of unverified-claim-presented-as-fact problem Kilbride's data quality rules are designed to avoid; worth remembering as a cautionary reference case", "basis": "This research pass" },
-    { "constraint": "Site's 2022 housing planning history (reduced from 450 to 270 units, developer calling it potentially \"not economically viable\")", "type": "KNOWN CONSTRAINT/precedent — shows Inverclyde's planning board has previously constrained a scheme on this exact site below the applicant's ask", "basis": "Inverclyde Now" }
+    {
+      "constraint": "No disclosed data centre MW demand or grid connection capacity",
+      "type": "KNOWN CONSTRAINT (a genuine information gap in the developer's own published materials, not just this research pass)",
+      "basis": "Slate Island Developments; DCD"
+    },
+    {
+      "constraint": "Very low community consultation response (n=4)",
+      "type": "POTENTIAL CONSTRAINT for Kilbride's own confidence in \"community support\" framing — should not be over-read as representative",
+      "basis": "This research pass"
+    },
+    {
+      "constraint": "Third-party data centre directories (DataCenterMap.com, ColoMap) already listing the unbuilt, pre-application site as a quotable, operating colocation facility (\"Spango Valley DCH1\")",
+      "type": "POTENTIAL DATA QUALITY CONSTRAINT — a real, external example of exactly the kind of unverified-claim-presented-as-fact problem Kilbride's data quality rules are designed to avoid; worth remembering as a cautionary reference case",
+      "basis": "This research pass"
+    },
+    {
+      "constraint": "Site's 2022 housing planning history (reduced from 450 to 270 units, developer calling it potentially \"not economically viable\")",
+      "type": "KNOWN CONSTRAINT/precedent — shows Inverclyde's planning board has previously constrained a scheme on this exact site below the applicant's ask",
+      "basis": "Inverclyde Now"
+    }
   ],
   "intelligence_summary": {
     "what_we_know": [
@@ -150,16 +347,106 @@
     "overall_confidence": "MEDIUM-HIGH. Planning history, ownership, and process facts are unusually well-sourced for this batch, largely because the developer runs its own detailed public consultation site. Grid and water — the two categories this schema treats as most important — are the weakest, and are genuine public-record gaps, not research shortfalls."
   },
   "sources": [
-    { "source_id": "S1", "title": "Spango Valley (place)", "organisation": "Wikipedia", "date": "ongoing", "classification": "Secondary", "claims_supported": "Geography, road history, IBM station", "url": null },
-    { "source_id": "S2", "title": "Spango Valley Planning Consultation (site)", "organisation": "Slate Island Developments", "date": "current", "classification": "Primary (developer)", "claims_supported": "Project description, process, consultation events", "url": null },
-    { "source_id": "S3", "title": "Consultation Updates", "organisation": "Slate Island Developments", "date": "~28 Apr 2026", "classification": "Primary (developer)", "claims_supported": "Feedback counts and content", "url": null },
-    { "source_id": "S4", "title": "Development Proposals", "organisation": "Slate Island Developments", "date": "~23 May 2025 [sic — page metadata date, content clearly describes the 2026 proposal]", "classification": "Primary (developer)", "claims_supported": "Planning policy basis, BESS capacity, site allocation", "url": null },
-    { "source_id": "S5", "title": "Former IBM factory site in Scotland earmarked for data center & BESS development", "organisation": "DataCenterDynamics", "date": "18 Jun 2026", "classification": "Secondary (trade press)", "claims_supported": "Building sizes, IBM history, timeline claim", "url": null },
-    { "source_id": "S6", "title": "PLANS For Old IBM Site Switch From Housing To Hi-Tech And Energy Uses", "organisation": "Inverclyde Now", "date": "current", "classification": "Secondary (local news)", "claims_supported": "IBM exit date (2017), consultation event detail", "url": null },
-    { "source_id": "S7", "title": "EASDALES 'Bitterly Disappointed' Over Spango Valley Decision", "organisation": "Inverclyde Now", "date": "~Mar 2022", "classification": "Secondary (local news)", "claims_supported": "5–4 vote, 270 vs 450 homes, Easdale reaction", "url": null },
-    { "source_id": "S8", "title": "Easdales backtrack on \"quality homes\" plan for AI data centre", "organisation": "Deadline News", "date": "29 May 2026", "classification": "Secondary (news)", "claims_supported": "Site ownership (Easdales), 70-acre figure, councillor quote, plan abandonment", "url": null },
-    { "source_id": "S9", "title": "IBM railway station", "organisation": "Wikipedia (ORR data)", "date": "ongoing", "classification": "Secondary (sourced from Office of Rail and Road, a primary statistical authority)", "claims_supported": "Coordinates, suspension status, passenger figures", "url": null },
-    { "source_id": "S10", "title": "Greenock West railway station", "organisation": "Wikipedia (ORR data)", "date": "ongoing", "classification": "Secondary", "claims_supported": "Nearest operating station reference", "url": null },
-    { "source_id": "S11", "title": "Spango Valley Campus / Spango Valley DCH1 listings", "organisation": "DataCenterMap.com; ColoMap", "date": "current", "classification": "Secondary (aggregator — flagged as a data-quality risk, not treated as evidence of operational status)", "claims_supported": "Used only to document the directory-listing risk itself", "url": null }
+    {
+      "source_id": "S1",
+      "title": "Spango Valley (place)",
+      "organisation": "Wikipedia",
+      "date": "ongoing",
+      "classification": "Secondary",
+      "claims_supported": "Geography, road history, IBM station",
+      "url": "https://en.wikipedia.org/wiki/Spango_Valley"
+    },
+    {
+      "source_id": "S2",
+      "title": "Spango Valley Planning Consultation (site)",
+      "organisation": "Slate Island Developments",
+      "date": "current",
+      "classification": "Primary (developer)",
+      "claims_supported": "Project description, process, consultation events",
+      "url": "https://www.spangovalleyconsultation.co.uk/"
+    },
+    {
+      "source_id": "S3",
+      "title": "Consultation Updates",
+      "organisation": "Slate Island Developments",
+      "date": "~28 Apr 2026",
+      "classification": "Primary (developer)",
+      "claims_supported": "Feedback counts and content",
+      "url": "https://www.spangovalleyconsultation.co.uk/updates/",
+      "url_confidence_note": "URL confidence: medium — page found by title match; exact publish date not independently re-verified."
+    },
+    {
+      "source_id": "S4",
+      "title": "Development Proposals",
+      "organisation": "Slate Island Developments",
+      "date": "~23 May 2025 [sic — page metadata date, content clearly describes the 2026 proposal]",
+      "classification": "Primary (developer)",
+      "claims_supported": "Planning policy basis, BESS capacity, site allocation",
+      "url": "https://www.spangovalleyconsultation.co.uk/proposals/"
+    },
+    {
+      "source_id": "S5",
+      "title": "Former IBM factory site in Scotland earmarked for data center & BESS development",
+      "organisation": "DataCenterDynamics",
+      "date": "18 Jun 2026",
+      "classification": "Secondary (trade press)",
+      "claims_supported": "Building sizes, IBM history, timeline claim",
+      "url": "https://www.datacenterdynamics.com/en/news/former-ibm-factory-site-in-scotland-earmarked-for-data-center-bess-development/"
+    },
+    {
+      "source_id": "S6",
+      "title": "PLANS For Old IBM Site Switch From Housing To Hi-Tech And Energy Uses",
+      "organisation": "Inverclyde Now",
+      "date": "current",
+      "classification": "Secondary (local news)",
+      "claims_supported": "IBM exit date (2017), consultation event detail",
+      "url": "https://www.inverclydenow.com/plans-for-old-ibm-site-switch-from-housing-to-hi-tech-and-energy-uses/"
+    },
+    {
+      "source_id": "S7",
+      "title": "EASDALES 'Bitterly Disappointed' Over Spango Valley Decision",
+      "organisation": "Inverclyde Now",
+      "date": "~Mar 2022",
+      "classification": "Secondary (local news)",
+      "claims_supported": "5–4 vote, 270 vs 450 homes, Easdale reaction",
+      "url": "https://www.inverclydenow.com/easdales-bitterly-disappointed-over-spango-valley-decision/"
+    },
+    {
+      "source_id": "S8",
+      "title": "Easdales backtrack on \"quality homes\" plan for AI data centre",
+      "organisation": "Deadline News",
+      "date": "29 May 2026",
+      "classification": "Secondary (news)",
+      "claims_supported": "Site ownership (Easdales), 70-acre figure, councillor quote, plan abandonment",
+      "url": "https://www.deadlinenews.co.uk/2026/05/29/easdales-backtrack-on-quality-homes-plan-for-ai-data-centre/"
+    },
+    {
+      "source_id": "S9",
+      "title": "IBM railway station",
+      "organisation": "Wikipedia (ORR data)",
+      "date": "ongoing",
+      "classification": "Secondary (sourced from Office of Rail and Road, a primary statistical authority)",
+      "claims_supported": "Coordinates, suspension status, passenger figures",
+      "url": "https://en.wikipedia.org/wiki/IBM_railway_station"
+    },
+    {
+      "source_id": "S10",
+      "title": "Greenock West railway station",
+      "organisation": "Wikipedia (ORR data)",
+      "date": "ongoing",
+      "classification": "Secondary",
+      "claims_supported": "Nearest operating station reference",
+      "url": "https://en.wikipedia.org/wiki/Greenock_West_railway_station"
+    },
+    {
+      "source_id": "S11",
+      "title": "Spango Valley Campus / Spango Valley DCH1 listings",
+      "organisation": "DataCenterMap.com; ColoMap",
+      "date": "current",
+      "classification": "Secondary (aggregator — flagged as a data-quality risk, not treated as evidence of operational status)",
+      "claims_supported": "Used only to document the directory-listing risk itself",
+      "url": "https://www.datacentermap.com/united-kingdom/glasgow/spango-valley-campus/",
+      "url_confidence_note": "URL confidence: medium — a second matching listing also exists at ColoMap (colomap.com/facilities/spango-valley-dch1/) for the same data-quality-risk pattern."
+    }
   ]
 }

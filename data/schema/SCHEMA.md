@@ -100,7 +100,8 @@ Each source has:
 | `date` | Publication date, if known. |
 | `classification` | Primary or Secondary, with a note on why (e.g. "Primary (regulator)", "Secondary (trade press)"). |
 | `claims_supported` | What this source is cited for in the record. |
-| `url` | Source URL, where known. Not present in the original research pass for these sources, so recorded as `null` here — see the Transfer Log for why. |
+| `url` | Source URL. Not present in the original research pass (see the Transfer Log) — backfilled afterwards by independently searching for and verifying each source's real page. Left `null` where no confident match could be found; never guessed. |
+| `url_confidence_note` | Optional. Present only when a backfilled `url` is a medium- (not high-) confidence match — e.g. matched by title/topic but not independently re-fetched to confirm. Shown in the UI as a caveat next to the source. |
 
 ## `/data/index.json`
 

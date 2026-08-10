@@ -380,29 +380,28 @@
 
   function renderSources(sources) {
     if (!sources || !sources.length) return "";
-    const rows = sources
-      .map(
-        (s) => `
-      <tr>
-        <td class="src-id">${escapeHtml(s.source_id)}</td>
-        <td>${escapeHtml(s.title)}</td>
-        <td>${escapeHtml(s.organisation)}</td>
-        <td>${escapeHtml(s.date)}</td>
-        <td>${escapeHtml(s.classification)}</td>
-        <td>${escapeHtml(s.claims_supported)}</td>
-        <td>${s.url ? `<a href="${escapeHtml(s.url)}" target="_blank" rel="noopener">link</a>` : `<span class="empty-note">no URL on record</span>`}</td>
-      </tr>`
-      )
+    const items = sources
+      .map((s) => {
+        const dateBadge = s.date ? `<span class="source-date">${escapeHtml(s.date)}</span>` : "";
+        const titleEl = s.url
+          ? `<a class="source-title-link" href="${escapeHtml(s.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(s.title)} ↗</a>`
+          : `<span class="source-title-plain">${escapeHtml(s.title)}</span>`;
+        const noLink = s.url ? "" : `<span class="source-nolink">no URL on record</span>`;
+        return `
+      <div class="source-item">
+        ${titleEl}
+        ${dateBadge}
+        ${noLink}
+        <div class="source-meta"><span class="src-id">${escapeHtml(s.source_id)}</span>${escapeHtml(s.organisation)} · ${escapeHtml(s.classification)}</div>
+        ${s.claims_supported ? `<div class="source-claims">Supports: ${escapeHtml(s.claims_supported)}</div>` : ""}
+        ${s.url_confidence_note ? `<div class="source-claims">⚠ ${escapeHtml(s.url_confidence_note)}</div>` : ""}
+      </div>`;
+      })
       .join("");
     return `
       <section>
         <div class="section-title">Sources</div>
-        <div class="asset-table-wrap">
-          <table class="source-table">
-            <thead><tr><th>ID</th><th>Title</th><th>Organisation</th><th>Date</th><th>Classification</th><th>Claims supported</th><th>Link</th></tr></thead>
-            <tbody>${rows}</tbody>
-          </table>
-        </div>
+        <div class="source-list">${items}</div>
       </section>
     `;
   }

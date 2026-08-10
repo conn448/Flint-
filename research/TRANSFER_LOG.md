@@ -70,11 +70,17 @@ themselves supplied, and so could not be transferred:
 3. **Source URLs.** None of the three source registers in the supplied PDFs
    included hyperlinks — only title, organisation, date, and
    primary/secondary classification. Every `url` field in
-   `data/sites/KIB-000X.json` is therefore `null`. This is a direct,
-   faithful transfer of what was provided (no URLs existed to transfer),
-   not a data-entry gap on this end — but it means the live site cannot
-   yet link out to original sources, only cite them by name. See "Adding
-   URLs" in the root `README.md` for how to fill these in later.
+   `data/sites/KIB-000X.json` was therefore `null` on initial transfer. This
+   has since been **backfilled**: each of the 52 sources across the three
+   records was independently searched for and its real URL verified against
+   title/organisation/date before being added, rather than transferred from
+   the original PDFs (which never had them). 51 of 52 were matched with
+   high or medium confidence; medium-confidence matches carry a visible
+   `url_confidence_note` in the record and on the site page. One source
+   (KIB-0001 S2, "Hunterston A / B nuclear power station") was deliberately
+   left `url: null` because no single Wikipedia article corresponds to that
+   combined title — separate A and B articles exist, and picking one would
+   misrepresent what the record cites.
 4. **An original, standalone methodology/schema document**, if one exists in
    the other conversation. None was supplied. `data/schema/SCHEMA.md` and
    `methodology/README.md` in this repository are **reconstructions**,
