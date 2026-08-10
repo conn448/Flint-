@@ -1,0 +1,387 @@
+{
+  "id": "KIB-0007",
+  "name": "Coalburn BESS Cluster",
+  "official_name": "Coalburn BESS Cluster — three distinct projects (Coalburn 1, Coalburn 2, Carlisle Road BESS), kept separate per this dataset's naming-collision discipline, grouped under one KIB record because they share one grid cluster",
+  "alternative_names": ["Coalburn 1 (Coalburn Energy Storage Project)", "Coalburn 2", "Carlisle Road BESS"],
+  "site_type": "Cluster of three separately-developed, separately-consented Battery Energy Storage System (BESS) projects, connecting to the same substation pair",
+  "location": {
+    "description": "Coalburn 1: east of Coalburn village, ~1.4km SE of Coalburn substation, west of the M74. Coalburn 2: land at Broken Cross Open Cast Mine, Tower Road, Douglas, Lanark, ML11 9PB. Carlisle Road BESS: land adjacent to Carlisle Road (B7078), Coalburn; Central Grid Reference NT 79334 41139.",
+    "local_authority": "South Lanarkshire Council",
+    "region": "South Lanarkshire"
+  },
+  "coordinates": {
+    "primary": {
+      "lat": null,
+      "lng": null,
+      "label": "Coalburn cluster (South Lanarkshire)"
+    },
+    "points": [
+      {
+        "label": "Coalburn 1 site",
+        "lat": null,
+        "lng": null,
+        "status": "UNKNOWN",
+        "note": "16.4 hectares, east of Coalburn village, west of the M74 — described qualitatively, precise coordinates not sourced this pass."
+      },
+      {
+        "label": "Coalburn 2 site (Broken Cross Open Cast Mine)",
+        "lat": null,
+        "lng": null,
+        "status": "UNKNOWN",
+        "note": "21.46 hectares, postcode ML11 9PB — precise coordinates not sourced this pass."
+      },
+      {
+        "label": "Carlisle Road BESS site",
+        "lat": null,
+        "lng": null,
+        "status": "VERIFIED (as an OS National Grid Reference, not converted to lat/lng this pass)",
+        "note": "Central Grid Reference NT 79334 41139, sourced from the statutory public notice. Not converted to decimal lat/lng this pass to avoid introducing conversion error — the raw grid reference is the verified, sourced value."
+      }
+    ]
+  },
+  "site_area": {
+    "text": "Three separate parcels: Coalburn 1, 16.4 hectares, predominantly agricultural land. Coalburn 2, 21.46 hectares at the former Broken Cross opencast coal mine. Carlisle Road BESS, 7 acres (3 hectares) of rough grazing. A separate commercial listing describes a \"38.7-acre, grid-connected freehold\" Coalburn BESS site acquisition — likely referring to Coalburn 1's site specifically given the closest size match, but not confirmed as the same transaction this pass.",
+    "status": "VERIFIED for each individual parcel; the commercial-listing figure is SECONDARY-SOURCED and not reconciled to a specific project with certainty"
+  },
+  "current_status": "Coalburn 1: planning permission and Final Investment Decision (FID) both received December 2023; commercial operations targeted late 2025/early 2026. Coalburn 2: FID December 2024; construction under way; targeted operational ~2027. Carlisle Road BESS: Section 36 application submitted; South Lanarkshire Council (statutory consultee) recommended approval; ECU decision expected early 2025.",
+  "owner": "Not established this pass (land ownership specifics not sourced for any of the three parcels)",
+  "developer_operator": "Coalburn 1: Copenhagen Infrastructure Partners (CIP) + Alcemi. Coalburn 2: CIP + Alcemi. Carlisle Road BESS: Zenobē Energy Limited.",
+  "identification_confidence": {
+    "level": "High",
+    "notes": "Coalburn 1: high confidence, multiple independent, technically specific sources. Coalburn 2: high confidence, primary source is the developer's own Section 36 Planning, Design and Access Statement. Carlisle Road BESS: high confidence, primary source is the statutory public notice for the S36 application. Three distinct projects kept separate per this dataset's naming-collision discipline, but grouped in one KIB record because they form a single grid cluster."
+  },
+  "why_it_matters": "This is the single most concretely evidenced infrastructure cluster in the entire Kilbride dataset so far — three separate developers, ~1.2GW of combined battery capacity, all independently confirmed via primary planning/statutory-notice documents, all connecting into the same substation pair (Coalburn / Coalburn North) that KIB-0004 already established is being actively reinforced by NESO/SP Energy Networks to enable 1,030MW of new local capacity. This cluster is very likely the primary consumer of that headroom — the single most important open question flagged in the Coalburn Corridor opportunity analysis is largely answered here: there may be little to no room left for a new large load at Coalburn itself without further reinforcement beyond what's already planned.",
+  "sections": {
+    "land": [
+      {
+        "fact": "Coalburn 1 site: 16.4 hectares, described as \"predominantly on agricultural land\"",
+        "status": "VERIFIED (developer/project database, technically specific)",
+        "source": "nsenergybusiness.com"
+      },
+      {
+        "fact": "Coalburn 2 site: 21.46 hectares at the former Broken Cross opencast coal mine; southern section is bare ground from the former mine; central/northern section is restored grassland; two settlement ponds; some National Forest Inventory woodland present (not Ancient Woodland Inventory designated)",
+        "status": "VERIFIED — this is the developer's own Section 36 Planning, Design and Access Statement, the strongest primary source obtained anywhere in this dataset",
+        "source": "Alcemi (via RPS Group, planning consultant) — Primary (developer's own submitted document)"
+      },
+      {
+        "fact": "Coalburn 2 site is ~1.3km from the Coalburn Moss Site of Special Scientific Interest (SSSI), beyond the M74 — i.e. a real environmental designation nearby but not on-site",
+        "status": "VERIFIED",
+        "source": "Alcemi S36 Planning, Design and Access Statement"
+      },
+      {
+        "fact": "A Core Path crosses the Coalburn 2 access track; an Aspirational Core Path lies 1.1km northeast; public access to Wren Kitchens units exists ~2.6km northwest of the site (indicating existing distribution/logistics infrastructure in the wider area)",
+        "status": "VERIFIED",
+        "source": "Alcemi S36 Planning, Design and Access Statement"
+      },
+      {
+        "fact": "Carlisle Road BESS site: 7 acres (3 hectares) of rough grazing",
+        "status": "VERIFIED",
+        "source": "Zenobē (developer's own project page)"
+      },
+      {
+        "fact": "Coalburn village itself: population 1,220 (2020), a small settlement",
+        "status": "VERIFIED",
+        "source": "Wikipedia"
+      },
+      {
+        "fact": "A separate commercial listing describes a \"38.7-acre, grid-connected freehold\" Coalburn BESS site acquisition — likely referring to Coalburn 1's site specifically given the closest size match, but not confirmed as the same transaction this pass",
+        "status": "SECONDARY-SOURCED, not reconciled to a specific project with certainty",
+        "source": "Meadow Partners (real estate listing)"
+      }
+    ],
+    "grid": {
+      "narrative": "Coalburn 1 connects via underground cable to Coalburn Substation. Coalburn 2 and Carlisle Road BESS both connect to Coalburn North Substation, a 400/132kV site with switchyards, transformers and a control room, accessed from the B7078. This directly updates KIB-0004, which described \"Coalburn North 400kV substation\" as planned (per SP Energy Networks' TORI document, SPT-RI-2058). Two separate developers' live planning documents now describe Coalburn North as an existing, operating substation already taking connections. Reconciling this: most likely both are true — an existing Coalburn North substation is operational and already connected to Coalburn 2 and Carlisle Road, while SPEN's TORI reinforcement project is either an expansion of it or a related nearby work — but this has not been confirmed, and is flagged as a genuine open item rather than resolved by assumption.",
+      "facts": [
+        {
+          "fact": "Coalburn 1 connects via underground cable to Coalburn Substation",
+          "status": "VERIFIED",
+          "source": "nsenergybusiness.com"
+        },
+        {
+          "fact": "Coalburn 2 and Carlisle Road BESS both connect to Coalburn North Substation, a 400/132kV site with switchyards, transformers and a control room, accessed from the B7078",
+          "status": "VERIFIED (both developers' own primary documents independently name the same substation)",
+          "source": "Alcemi S36 statement; Zenobē project page"
+        },
+        {
+          "fact": "Ambiguity over whether \"Coalburn North\" is existing or still-planned infrastructure — this record's developer sources describe it as existing/operating, while KIB-0004's SP Energy Networks TORI source (SPT-RI-2058) described it as planned",
+          "status": "POTENTIAL DATA QUALITY ITEM — direct interaction between two prior KIB records, not resolved this pass",
+          "source": "Cross-reference against KIB-0004, this pass"
+        },
+        {
+          "fact": "Combined committed capacity at this cluster: 500MW (Coalburn 1) + 500MW (Coalburn 2, approximate) + 200MW (Carlisle Road) = ~1.2GW, against NESO's own cited 1,030MW headroom figure for the wider Redshaw reinforcement (KIB-0004)",
+          "status": "DERIVED BY KILBRIDE from the individual verified figures — this is the key finding of this record: the cluster's own committed capacity already meets or exceeds the entire figure NESO gave for newly-enabled local capacity, which is strong (though not conclusive, since Redshaw/Coalburn North may be partially distinct works) evidence that this specific corridor is close to saturated for new large-scale connections without further reinforcement",
+          "source": "Derived from the Coalburn 1, Coalburn 2, and Carlisle Road BESS capacity sources below"
+        }
+      ]
+    },
+    "power_generation": {
+      "assets": [
+        {
+          "asset": "Coalburn 1",
+          "technology": "Battery Energy Storage System",
+          "capacity": "500MW / 1,000MWh (2-hour)",
+          "status": "Planning permission and FID both Dec 2023; commercial operations targeted late 2025/early 2026",
+          "distance": "East of Coalburn village",
+          "source": "nsenergybusiness.com"
+        },
+        {
+          "asset": "Coalburn 2",
+          "technology": "Battery Energy Storage System",
+          "capacity": "500MW / 1,000MWh (claimed as 500MW in some sources; MW figure less precisely confirmed than Coalburn 1 in this pass)",
+          "status": "FID Dec 2024; construction under way; targeted 2027",
+          "distance": "Broken Cross Open Cast Mine, Douglas, Lanark",
+          "source": "Alcemi S36 statement; GlobeNewswire (CIP)"
+        },
+        {
+          "asset": "Carlisle Road BESS",
+          "technology": "Battery Energy Storage System",
+          "capacity": "200MW",
+          "status": "S36 application submitted; SLC recommended approval; ECU decision expected early 2025; not subject to an Environmental Impact Assessment",
+          "distance": "Adjacent to Carlisle Road (B7078), Coalburn",
+          "source": "Zenobē (developer's own project page); UK Gazette"
+        }
+      ],
+      "notes": "Not directly applicable in the generation sense — these are storage (demand+supply flexible) assets, not generation. Their stated purpose across all three projects is grid balancing/flexibility, explicitly to support integration of Scottish renewable generation (a curtailment-adjacent rationale, consistent with what KIB-0001's Highview record found at Hunterston)."
+    },
+    "planning": [
+      {
+        "item": "Coalburn 1",
+        "detail": "Planning permission and FID both received December 2023",
+        "status": "VERIFIED",
+        "source": "nsenergybusiness.com"
+      },
+      {
+        "item": "Coalburn 2",
+        "detail": "Section 36 application (Electricity Act 1989), submitted by Alcemi via RPS Group as planning consultant; FID December 2024",
+        "status": "VERIFIED",
+        "source": "Alcemi S36 statement"
+      },
+      {
+        "item": "Carlisle Road BESS",
+        "detail": "Section 36 application submitted by Zenobē; South Lanarkshire Council (statutory consultee to the ECU) recommended approval; a direction was also requested under s.57(2) of the Town and Country Planning (Scotland) Act 1997 deeming planning permission granted; ECU decision expected early 2025; not subject to an Environmental Impact Assessment",
+        "status": "VERIFIED (statutory public notice — as primary a source as exists for a live application)",
+        "source": "UK Gazette; publicnoticeportal.uk"
+      }
+    ],
+    "connectivity": {
+      "road": {
+        "text": "M74 motorway runs directly past/through the cluster (Coalburn 1 explicitly sited west of it); B7078 (Carlisle Road) provides local access to both Coalburn 2 and Carlisle Road BESS.",
+        "status": "VERIFIED"
+      },
+      "fibre": {
+        "text": "UNKNOWN, not researched — lower relevance for battery storage than for a data centre candidate.",
+        "status": "UNKNOWN"
+      }
+    },
+    "water": {
+      "geographic_proximity": {
+        "text": "Not a significant factor for battery storage (unlike a data centre). Coalburn 2's site has existing settlement ponds and standing water areas noted in the environmental survey — SEPA/drainage consenting not independently researched this pass.",
+        "status": "UNKNOWN / NOT APPLICABLE (battery storage, not a thermal or water-intensive load)"
+      }
+    },
+    "community": {
+      "independent_evidence": [
+        "No specific objection evidence found for any of the three projects this pass — in contrast to the sustained direct-action opposition history found elsewhere in the wider Douglas Coalfield (Mainshill, Happendon, Glentaggart East, per the Coalburn Corridor opportunity analysis). This is a genuinely different profile: these three BESS projects appear to have proceeded via standard consenting/statutory-consultee processes without the organised protest campaigns seen at the coal-extraction sites nearby.",
+        "First Minister John Swinney and Net Zero Secretary Gillian Martin visited Coalburn 1 specifically — a strong positive-visibility signal. Gillian Martin is on record acknowledging community concerns exist generally about battery storage proximity to housing, without stating this applies specifically to Coalburn."
+      ],
+      "developer_claims": []
+    },
+    "other_infrastructure": [
+      "RES (world's largest independent renewable energy company) manages Coalburn 1's asset operations from a Glasgow control centre — VERIFIED.",
+      "Wren Kitchens distribution unit(s) exist ~2.6km from Coalburn 2 — an existing significant logistics operation in the immediate area, worth noting as a precedent for large-footprint development already being accepted locally."
+    ]
+  },
+  "timeline": [
+    {
+      "date": "~May 2023",
+      "event": "Zenobē's Carlisle Road S36 application published in the Gazette",
+      "source": "UK Gazette"
+    },
+    {
+      "date": "Nov 2023",
+      "event": "Coalburn 1 construction begins",
+      "source": "New Civil Engineer"
+    },
+    {
+      "date": "Dec 2023",
+      "event": "Coalburn 1 planning permission and FID",
+      "source": "nsenergybusiness.com"
+    },
+    {
+      "date": "Dec 2024",
+      "event": "Coalburn 2 FID",
+      "source": "GlobeNewswire (CIP)"
+    },
+    {
+      "date": "Early 2025",
+      "event": "Carlisle Road BESS ECU decision expected",
+      "source": "Zenobē"
+    },
+    {
+      "date": "Apr 2025",
+      "event": "CIP divests 50% of Coalburn 1 to AXA IM Alts",
+      "source": "GlobeNewswire"
+    },
+    {
+      "date": "Oct 2025",
+      "event": "CIP divests 50% of Coalburn 2 to AIP Management",
+      "source": "GlobeNewswire"
+    },
+    {
+      "date": "Late 2025/early 2026",
+      "event": "Coalburn 1 targeted commercial operations",
+      "source": "nsenergybusiness.com"
+    },
+    {
+      "date": "~2027",
+      "event": "Coalburn 2 targeted operational",
+      "source": "New Civil Engineer"
+    }
+  ],
+  "derived_data": [
+    {
+      "claim": "Combined committed BESS capacity at Coalburn cluster ≈ 1.2GW, against NESO's own 1,030MW Redshaw headroom figure (KIB-0004) — the cluster's own capacity meets or exceeds the entire stated headroom",
+      "status": "DERIVED BY KILBRIDE. This is the strongest, most concrete answer this dataset has produced yet to the open question raised in the Coalburn Corridor opportunity analysis. It should be treated as strong evidence, not certainty — the Redshaw and Coalburn North works may not be identical or fully overlapping, and this derivation compares figures from different source documents rather than a single reconciled grid-capacity statement."
+    }
+  ],
+  "opportunities": [
+    "Based only on evidence gathered: the opportunity at Coalburn itself now looks substantially smaller than the Coalburn Corridor analysis assumed — this cluster appears to be most or all of what the confirmed grid reinforcement was sized for. Any future Kilbride opportunity analysis for this corridor should treat Coalburn as effectively committed, and should weight candidate areas B (Redshaw-adjacent, distinct from Coalburn itself) and C (wider Douglas Coalfield, with its own separate caveats) more heavily than candidate A."
+  ],
+  "constraints": [
+    {
+      "constraint": "Grid headroom likely substantially or fully committed by this cluster alone",
+      "type": "KNOWN CONSTRAINT — directly affects any future large-load siting reasoning for this corridor",
+      "basis": "This record's own derived data"
+    },
+    {
+      "constraint": "Ambiguity over whether \"Coalburn North\" is existing or still-planned infrastructure (conflict between KIB-0004's SPEN source and this record's developer sources)",
+      "type": "POTENTIAL DATA QUALITY CONSTRAINT — unresolved",
+      "basis": "Cross-reference, this pass"
+    },
+    {
+      "constraint": "Coalburn 2's SSSI (Coalburn Moss) 1.3km away and on-site woodland/water features",
+      "type": "POTENTIAL CONSTRAINT for further expansion at this specific site, though not disqualifying for the approved project itself",
+      "basis": "Alcemi S36 statement"
+    }
+  ],
+  "intelligence_summary": {
+    "what_we_know": [
+      "Three separately-developed, separately-consented BESS projects (CIP/Alcemi ×2, Zenobē ×1), combined ~1.2GW, all connecting to the Coalburn/Coalburn North substation pair, all independently sourced from primary planning or statutory-notice documents — the best-evidenced infrastructure cluster in this dataset."
+    ],
+    "what_we_dont_know": [
+      "Whether Coalburn North is fully operational now or still mid-reinforcement.",
+      "The precise relationship between this cluster's committed capacity and NESO's 1,030MW Redshaw figure.",
+      "Coalburn 2's exact confirmed MW (treated as 500MW by inference from being CIP/Alcemi's twin project to Coalburn 1, not independently confirmed at that exact figure this pass)."
+    ],
+    "what_changed_recently": "This record substantially revises the Coalburn Corridor opportunity analysis's central open question — rather than \"unknown whether headroom exists,\" the evidence now points toward \"likely committed,\" pending final reconciliation of the grid-infrastructure timeline ambiguity above.",
+    "further_investigation": [
+      "Direct confirmation from SP Energy Networks or NESO on current spare capacity at Coalburn/Coalburn North post-cluster-connection.",
+      "Coalburn 2's exact confirmed MW figure.",
+      "Resolution of the \"planned vs. existing\" Coalburn North discrepancy.",
+      "Whether any of the three projects has since reached commercial operation (post-dates this research).",
+      "Whether the Meadow Partners freehold listing refers to Coalburn 1 or a distinct parcel."
+    ],
+    "overall_confidence": "HIGH. This is the best-sourced record in the dataset — two of the three projects are evidenced by the developers' own submitted statutory planning documents, not press coverage."
+  },
+  "sources": [
+    {
+      "source_id": "S1",
+      "title": "Coalburn 1 Energy Storage Project, Scotland",
+      "organisation": "NS Energy Business (project database)",
+      "date": "current",
+      "classification": "Secondary (technically specific, project-database standard)",
+      "claims_supported": "Coalburn 1 site area, capacity, grid connection, timeline",
+      "url": null
+    },
+    {
+      "source_id": "S2",
+      "title": "Coalburn II Planning, Design and Access Statement (S36 application)",
+      "organisation": "Alcemi (via RPS Group)",
+      "date": "current",
+      "classification": "Primary (developer's own submitted statutory document)",
+      "claims_supported": "Coalburn 2 land, grid, environmental designations",
+      "url": null
+    },
+    {
+      "source_id": "S3",
+      "title": "Coalburn, South Lanarkshire 200MW Battery Energy Storage System",
+      "organisation": "Zenobē",
+      "date": "current",
+      "classification": "Primary (developer)",
+      "claims_supported": "Carlisle Road BESS site, capacity, grid connection",
+      "url": null
+    },
+    {
+      "source_id": "S4",
+      "title": "Carlisle Road (B7078), Coalburn — statutory notice",
+      "organisation": "UK Gazette / publicnoticeportal.uk",
+      "date": "~May 2023",
+      "classification": "Primary (statutory notice)",
+      "claims_supported": "Carlisle Road BESS S36 application, grid reference",
+      "url": null
+    },
+    {
+      "source_id": "S5",
+      "title": "Battery storage sites deemed 'formidable' for Scotland's energy future",
+      "organisation": "Energy Voice / PA",
+      "date": "current",
+      "classification": "Secondary (news, government visit)",
+      "claims_supported": "FM/Net Zero Secretary visit, community concerns context",
+      "url": null
+    },
+    {
+      "source_id": "S6",
+      "title": "Construction of Europe's biggest battery farm on former Scottish coal mine to begin",
+      "organisation": "New Civil Engineer",
+      "date": "current",
+      "classification": "Secondary (trade press)",
+      "claims_supported": "Construction start, Coalburn 2 target date",
+      "url": null
+    },
+    {
+      "source_id": "S7",
+      "title": "RES takes charge of major European battery project",
+      "organisation": "RES Group",
+      "date": "current",
+      "classification": "Primary (asset manager's own release)",
+      "claims_supported": "Coalburn 1 asset operations management",
+      "url": null
+    },
+    {
+      "source_id": "S8",
+      "title": "Copenhagen Infrastructure Partners to partially divest Coalburn 1",
+      "organisation": "GlobeNewswire (CIP)",
+      "date": "Apr 2025",
+      "classification": "Primary (developer)",
+      "claims_supported": "Coalburn 1 divestment to AXA IM Alts",
+      "url": null
+    },
+    {
+      "source_id": "S9",
+      "title": "Copenhagen Infrastructure Partners divests 50% of Coalburn 2",
+      "organisation": "GlobeNewswire (CIP)",
+      "date": "Oct 2025",
+      "classification": "Primary (developer)",
+      "claims_supported": "Coalburn 2 divestment to AIP Management",
+      "url": null
+    },
+    {
+      "source_id": "S10",
+      "title": "Coalburn (place)",
+      "organisation": "Wikipedia",
+      "date": "ongoing",
+      "classification": "Secondary",
+      "claims_supported": "Village population",
+      "url": null
+    },
+    {
+      "source_id": "S11",
+      "title": "Coalburn BESS Site Scotland (listing)",
+      "organisation": "Meadow Partners",
+      "date": "current",
+      "classification": "Secondary (commercial real estate listing)",
+      "claims_supported": "38.7-acre freehold listing, not reconciled to a specific project",
+      "url": null
+    }
+  ]
+}

@@ -1,0 +1,351 @@
+{
+  "id": "KIB-0005",
+  "name": "Auchtertool",
+  "official_name": "Cato Data Centre (also \"Cato Data Centre Campus\")",
+  "alternative_names": ["Stoic / \"the Stoics flagship\" (informal early press name)"],
+  "site_type": "Proposed hyperscale data centre, farmland adjacent to an existing major gas processing plant",
+  "location": {
+    "description": "Land to the north of Camilla Road, Gleniston, Auchtertool, Fife — between Kirkcaldy and Cowdenbeath, immediately next to the existing Mossmorran gas plant",
+    "local_authority": "Fife Council",
+    "region": "Fife"
+  },
+  "coordinates": {
+    "primary": {
+      "lat": null,
+      "lng": null,
+      "label": "Camilla Farm, Auchtertool"
+    },
+    "points": [
+      {
+        "label": "Camilla Farm site area (postcode KY2 5XW)",
+        "lat": null,
+        "lng": null,
+        "status": "UNKNOWN",
+        "note": "Not sourced to a precise point this pass — only the postcode area (KY2 5XW), obtained via a third-party planning tracker, is known."
+      }
+    ]
+  },
+  "site_area": {
+    "text": "25 hectares",
+    "status": "VERIFIED"
+  },
+  "current_status": "Planning Permission in Principle formally submitted — reference 26/01243/PPP, published on the Fife Planning Portal 25 May 2026; public comment period ran to 2 July 2026. An earlier EIA Screening Request (ref 25/03079/SCR) was validated 12 Nov 2025, preceding the full application.",
+  "owner": "Not established this pass (farmland — specific ownership not sourced)",
+  "developer_operator": "ILI Group / ILI Energy, via project entity \"ILI Cato Ltd\"",
+  "identification_confidence": {
+    "level": "High",
+    "notes": "This is now the best-documented single application in the batch: a live planning reference number, a confirmed Gate 2 grid position claim, and a dedicated project website, all independently corroborated across five or more separate outlets."
+  },
+  "why_it_matters": "Cato is the only candidate in this batch with a specific, checkable, developer-claimed Gate 2 grid connection position — a formal stage in NESO's connections process — attached to a confirmed 600MW figure, sited directly next to Scotland's Mossmorran gas processing plant. It is simultaneously the batch's clearest test case for community opposition (a formal community council objection naming the development \"more extensive than the village itself\") and for a specific legal/procedural question (a cited court ruling potentially affecting how the application's EIA is decided).",
+  "sections": {
+    "land": [
+      {
+        "fact": "Site is immediately adjacent to the existing Mossmorran gas plant (NGL/petrochemical processing)",
+        "status": "VERIFIED",
+        "source": "ILI Energy (developer, but this is a straightforward locational fact)"
+      },
+      {
+        "fact": "Site is allocated in Fife Council's Local Development Plan for an extension of the Mossmorran plant — the developer states it believes the land \"would be better suited\" to a data centre instead",
+        "status": "VERIFIED that this is the LDP allocation; the data-centre repurposing is the developer's own framing",
+        "source": "ILI Energy"
+      },
+      {
+        "fact": "Land is identified for \"employment use\" in the current Fife LDP and is not designated Green Belt",
+        "status": "VERIFIED (reported independently across two trade outlets, both citing the application itself)",
+        "source": "DataCentreNews.uk; DataCentreReview"
+      },
+      {
+        "fact": "Plans as submitted reportedly show the buildings covering \"Halyard's Castle\"",
+        "status": "SECONDARY-SOURCED — a single campaign-group source; not independently corroborated this pass, and the exact identity/significance of this feature is not established",
+        "source": "APRS"
+      }
+    ],
+    "grid": {
+      "narrative": "This is the strongest, most specific developer-side grid claim in the batch — but it remains a developer claim. No independent NESO or SP Energy Networks source confirming the Gate 2 position specifically for this site was found this pass.",
+      "facts": [
+        {
+          "fact": "Cato would have a 600MW grid connection at maximum capacity",
+          "status": "DEVELOPER CLAIM, but reported independently and consistently across at least three separate trade outlets citing the application itself",
+          "source": "ILI Group (via DataCentreNews.uk, DataCentreReview, DCD)"
+        },
+        {
+          "fact": "The site has an approved Gate 2 grid position — a formal, named stage in the GB connections process that underpins access to network capacity for large developments",
+          "status": "DEVELOPER CLAIM, specific and falsifiable (checkable against NESO's own connection registers in principle), reported independently by two outlets",
+          "source": "DataCentreNews.uk; DataCentreReview"
+        },
+        {
+          "fact": "Development includes \"electricity substations\" as part of the physical proposal (per the application's own description of what's included)",
+          "status": "VERIFIED (from the application description itself, as summarised by APRS's formal objection)",
+          "source": "APRS objection letter, quoting application description"
+        },
+        {
+          "fact": "A separate, already-constructed BESS exists next to the Cato site",
+          "status": "VERIFIED",
+          "source": "APRS"
+        },
+        {
+          "fact": "Site \"chosen for its strong electricity grid connection\"",
+          "status": "DEVELOPER CLAIM — vague/promotional framing, distinct from and less specific than the Gate 2 claim above",
+          "source": "ILI Energy project site"
+        }
+      ]
+    },
+    "power_generation": {
+      "assets": [],
+      "notes": "Not directly applicable — this is a demand-side (load) site, not a generation asset. Relevant context: Mossmorran (adjacent) is a major existing gas processing/NGL plant, not itself a data-centre-relevant generation source, but establishes this as an already-industrialised energy corridor. Wider ILI Group \"Stoics\" network — newly discovered, relevant leads for future Scout rounds, not yet Kilbride candidates: Rufus (East Ayrshire, 540MW proposed) and Aurelius (North Lanarkshire, 400MW proposed) — both DEVELOPER-STATED, reported via the same trade coverage as Cato; neither was in the original KIB-0001–0010 list."
+    },
+    "planning": [
+      {
+        "item": "Planning reference",
+        "detail": "26/01243/PPP, Fife Planning Portal, published 25 May 2026, comment deadline 2 July 2026",
+        "status": "VERIFIED — primary reference number",
+        "source": "APRS (quoting the portal directly)"
+      },
+      {
+        "item": "Prior stage",
+        "detail": "EIA Screening Request, ref 25/03079/SCR, validated 12 Nov 2025, at \"Camilla Farm, Auchtertool, Kirkcaldy, Fife, KY2 5XW\"",
+        "status": "VERIFIED (third-party planning tracker)",
+        "source": "datacenters.com aggregator, citing the tracker"
+      },
+      {
+        "item": "EIA screening process",
+        "detail": "Extensions granted to the screening determination deadline, reportedly due to a NatureScot consultation",
+        "status": "SECONDARY-SOURCED, chronology not fully resolved this pass",
+        "source": "APRS"
+      },
+      {
+        "item": "Formal objection",
+        "detail": "Action to Protect Rural Scotland (APRS) submitted a formal objection (author: Nikki Sinclair, Policy Manager) citing lack of development-plan support and inadequate environmental-impact information",
+        "status": "VERIFIED — this is a real, submitted planning objection, a primary document in its own right",
+        "source": "APRS"
+      },
+      {
+        "item": "Legal question raised in that objection",
+        "detail": "Whether the Raeshaw Farms Ltd v Scottish Ministers ruling affects how the EIA decision should be handled, given the application's own description of substations/grid connections",
+        "status": "VERIFIED that this question was formally raised; the ruling's actual implications were not established this pass — flagging as a genuinely open legal question, not resolving it",
+        "source": "APRS objection letter"
+      },
+      {
+        "item": "Objection volume",
+        "detail": "More than 1,200 objections lodged; separate petition over 8,000 signatures (carried forward from earlier batch pass)",
+        "status": "VERIFIED (batch pass)",
+        "source": "DataCenterDynamics; Scotsman"
+      },
+      {
+        "item": "Community council position",
+        "detail": "Auchtertool Community Council chair Andrea Cail: \"dismayed,\" will \"vigorously oppose,\" calling the development larger than the village itself",
+        "status": "VERIFIED (direct quote, multiple outlets)",
+        "source": "DCD; BeBeez"
+      },
+      {
+        "item": "Potential legal challenge",
+        "detail": "Fife Today reportedly suggests a legal challenge could be in the works",
+        "status": "SECONDARY-SOURCED, speculative",
+        "source": "DCD (citing Fife Today)"
+      },
+      {
+        "item": "Political context",
+        "detail": "Scottish Greens have called for the plans to be rejected, in the context of a Holyrood arithmetic where SNP now needs other parties' support",
+        "status": "VERIFIED",
+        "source": "DataCentreReview"
+      }
+    ],
+    "connectivity": {
+      "road": {
+        "text": "Site is adjacent to Camilla Road. Fibre, rail, and wider road-network specifics not researched this pass.",
+        "status": "UNKNOWN beyond stated adjacency"
+      }
+    },
+    "water": {
+      "usable_permitted_supply": {
+        "text": "Developer states annual water consumption of ~34,000 m³ — described as equivalent to ~239 homes' annual use.",
+        "status": "DEVELOPER CLAIM — specific and falsifiable",
+        "source": "DataCentreNews.uk (citing the application)"
+      },
+      "independent_flag": {
+        "text": "Developer states the data centre would be supplied via infrastructure separate from the network serving Auchtertool village.",
+        "status": "DEVELOPER CLAIM",
+        "source": "DataCentreNews.uk"
+      },
+      "geographic_proximity": {
+        "text": "Developer states Scottish Water has confirmed sufficient capacity.",
+        "status": "DEVELOPER CLAIM, reporting a third party's position at second hand — not independently confirmed directly with Scottish Water this pass",
+        "source": "DataCentreNews.uk"
+      }
+    },
+    "community": {
+      "independent_evidence": [
+        "Extensive, well-documented opposition: 1,200+ objections, 8,000+ signature petition, formal community council objection, formal APRS objection, cited heritage/wildlife-reserve/castle-ruin concerns (carried forward and reinforced from the batch pass).",
+        "APRS has independently calculated the data centre would use energy equivalent to roughly half of Scotland's households, or ~20% of Scotland's total energy use — this is APRS's own estimate, methodology not disclosed in the source found, and should be treated as a campaign-group calculation, not a verified figure, though it is a useful sense-check against the confirmed 600MW capacity claim."
+      ],
+      "developer_claims": []
+    },
+    "other_infrastructure": [
+      "Mossmorran gas processing plant (existing, major, adjacent) — a significant existing industrial energy asset in its own right, not independently profiled this pass but relevant context for why this specific corridor was already earmarked for industrial/energy-related expansion before the data centre proposal existed."
+    ]
+  },
+  "timeline": [
+    {
+      "date": "12 Nov 2025",
+      "event": "EIA Screening Request validated (ref 25/03079/SCR)",
+      "source": "datacenters.com tracker"
+    },
+    {
+      "date": "~Jan 2026",
+      "event": "EIA screening extension(s) granted, reportedly linked to NatureScot consultation",
+      "source": "APRS"
+    },
+    {
+      "date": "25 May 2026",
+      "event": "Planning Permission in Principle application published (ref 26/01243/PPP)",
+      "source": "APRS; Fife Planning Portal"
+    },
+    {
+      "date": "~early Jun 2026",
+      "event": "Multiple trade outlets report the submission; community council formally objects; 1,200+ objections and 8,000+ signature petition reported",
+      "source": "DCD; BeBeez; Scotsman"
+    },
+    {
+      "date": "2 Jul 2026",
+      "event": "Public comment/objection deadline",
+      "source": "APRS"
+    },
+    {
+      "date": "~2 weeks before this research",
+      "event": "Coverage continues (DCD article dated \"2 weeks ago\" relative to this research date)",
+      "source": "DCD"
+    }
+  ],
+  "derived_data": [
+    {
+      "claim": "Distance from Cato to the nearest constrained transmission boundary",
+      "status": "DERIVED BY KILBRIDE — NOT CALCULABLE, site coordinates remain at postcode-area precision only."
+    },
+    {
+      "claim": "Distance to Mossmorran plant",
+      "status": "DERIVED BY KILBRIDE — effectively adjacent/zero, per the qualitative \"next to\" description, but no precise figure obtained."
+    }
+  ],
+  "opportunities": [
+    "Based only on evidence gathered: this is the batch's clearest case of a data-centre developer claiming to have already secured a formal grid capacity position (Gate 2) prior to planning consent — if independently verified, this would be a materially different and stronger grid-access claim than any other proposed-load candidate in the batch."
+  ],
+  "constraints": [
+    {
+      "constraint": "Gate 2 grid position claim unverified against any NESO/grid-operator primary source",
+      "type": "KNOWN CONSTRAINT for Kilbride's own confidence, not necessarily for the project",
+      "basis": "This research pass"
+    },
+    {
+      "constraint": "Formal, sustained, large-scale community and campaign-group opposition",
+      "type": "KNOWN CONSTRAINT",
+      "basis": "Multiple sources, batch + this pass"
+    },
+    {
+      "constraint": "Open legal question re: Raeshaw Farms Ltd v Scottish Ministers and EIA handling",
+      "type": "POTENTIAL CONSTRAINT — could affect timeline/validity of the process itself",
+      "basis": "APRS"
+    },
+    {
+      "constraint": "Site allocated by the LDP for a different use (Mossmorran extension), now being repurposed by the developer's own initiative",
+      "type": "POTENTIAL CONSTRAINT — development-plan conformity question, directly cited in APRS's objection",
+      "basis": "APRS"
+    }
+  ],
+  "intelligence_summary": {
+    "what_we_know": [
+      "A live, numbered planning application (26/01243/PPP) with a confirmed submission and comment-deadline date.",
+      "A specific, if unverified, Gate 2 grid position claim attached to a confirmed 600MW figure.",
+      "Extensive, well-documented, multi-source community and campaign opposition.",
+      "A specific legal question already raised by a formal objector."
+    ],
+    "what_we_dont_know": [
+      "Independent confirmation of the Gate 2 grid position.",
+      "Precise site coordinates.",
+      "Fife Council's eventual decision or timeline for one.",
+      "The Raeshaw Farms ruling's actual bearing on this case."
+    ],
+    "what_changed_recently": "This pass upgrades the batch record from \"planning application in principle submitted\" (unreferenced) to a fully numbered, dated, sourced application with a specific and unusually strong grid-position claim — a substantial confidence upgrade on the Grid and Planning sections specifically.",
+    "further_investigation": [
+      "Independent verification of the Gate 2 grid position via NESO's own published data.",
+      "Fife Council's decision timeline and any committee date.",
+      "The Raeshaw Farms ruling's actual relevance.",
+      "Rufus (East Ayrshire) and Aurelius (North Lanarkshire) as new Scout candidates.",
+      "Precise site coordinates for accurate distance derivations."
+    ],
+    "overall_confidence": "MEDIUM-HIGH. Planning and community facts are now strongly sourced with a primary reference number. Grid claims remain developer-sourced despite being unusually specific."
+  },
+  "sources": [
+    {
+      "source_id": "S1",
+      "title": "ILI files to develop 600MW Stoic data center in Fife, Scotland",
+      "organisation": "DataCenterDynamics",
+      "date": "~2 weeks before this research",
+      "classification": "Secondary (trade press)",
+      "claims_supported": "Application submission",
+      "url": null
+    },
+    {
+      "source_id": "S2",
+      "title": "ILI Group seeks approval for GBP £5bn Fife data centre",
+      "organisation": "DataCentreNews.uk",
+      "date": "5 Jun 2026",
+      "classification": "Secondary (trade press, citing application directly)",
+      "claims_supported": "Grid claims, water claims",
+      "url": null
+    },
+    {
+      "source_id": "S3",
+      "title": "ILI Group submits plans for £5bn Fife AI data centre",
+      "organisation": "DataCentreReview",
+      "date": "11 Jun 2026",
+      "classification": "Secondary (trade press)",
+      "claims_supported": "Grid claims, political context",
+      "url": null
+    },
+    {
+      "source_id": "S4",
+      "title": "APRS Objection to Fife Council — Auchtertool Data Centre",
+      "organisation": "Action to Protect Rural Scotland",
+      "date": "25 Jun 2026",
+      "classification": "Secondary (campaign group) but a real, submitted planning document",
+      "claims_supported": "Formal objection, legal question, energy estimate",
+      "url": null
+    },
+    {
+      "source_id": "S5",
+      "title": "ILI Group: Cato (Fife, Scotland) facility profile",
+      "organisation": "datacenters.com",
+      "date": "current",
+      "classification": "Secondary (aggregator, but sources a planning-tracker reference number)",
+      "claims_supported": "EIA screening reference",
+      "url": null
+    },
+    {
+      "source_id": "S6",
+      "title": "ILI files to develop 600MW Stoic data center — BeBeez reprint",
+      "organisation": "BeBeez International",
+      "date": "3 Jun 2026",
+      "classification": "Secondary (reprint of DCD)",
+      "claims_supported": "Community council position",
+      "url": null
+    },
+    {
+      "source_id": "S7",
+      "title": "ILI Cato, Auchtertool, Fife (campaign page)",
+      "organisation": "APRS",
+      "date": "1 Mar 2026",
+      "classification": "Secondary (campaign)",
+      "claims_supported": "Background campaign context",
+      "url": null
+    },
+    {
+      "source_id": "S8",
+      "title": "Cato Data Centre Project (own site)",
+      "organisation": "ILI Energy",
+      "date": "current",
+      "classification": "Primary (developer)",
+      "claims_supported": "Developer's own project framing",
+      "url": null
+    }
+  ]
+}

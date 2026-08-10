@@ -93,14 +93,57 @@ themselves supplied, and so could not be transferred:
 6. **Any site records beyond KIB-0003** that may exist in the other
    conversation but were not exported/attached to this session.
 
+## Second transfer batch (KIB-0005, KIB-0006, KIB-0007)
+
+Three further PDF dossiers were supplied and transcribed in full, following
+the same rules as the first batch — no invented values, no resolved
+contradictions, no coordinates guessed where only a postcode or grid
+reference was sourced:
+
+- `data/sites/KIB-0005.json` — Auchtertool (Cato Data Centre), Fife. The
+  best-documented single application in the dataset so far: a live planning
+  reference (26/01243/PPP), a developer-claimed Gate 2 grid position and
+  600MW capacity figure (both flagged as unverified developer claims, not
+  upgraded), and extensive sourced community opposition.
+- `data/sites/KIB-0006.json` — Haspielaw Farm Data Centre, South
+  Lanarkshire. Deliberately the thinnest record in the dataset: a precise
+  postcode and a named developer (Apatura) are essentially all that is
+  known. The ~250MW figure is explicitly a campaign group's own outside
+  estimate, not a developer claim, and is labelled as such.
+- `data/sites/KIB-0007.json` — Coalburn BESS Cluster, South Lanarkshire.
+  Three separately-owned, separately-consented battery storage projects
+  (Coalburn 1, Coalburn 2, Carlisle Road BESS) grouped under one KIB record
+  because they share a grid cluster — following the same multi-project
+  handling used for KIB-0001 Hunterston. Includes a Kilbride-derived finding
+  that this cluster's combined ~1.2GW committed capacity likely accounts for
+  most or all of the 1,030MW grid headroom referenced in the (not yet
+  transferred) KIB-0004 record.
+
+None of these three records include precise site coordinates — the source
+dossiers themselves only had a postcode (Cato, Haspielaw) or an OS National
+Grid reference for one of three Coalburn sub-projects (Carlisle Road BESS).
+Rather than approximate or invent a lat/lng, `coordinates.primary` is left
+`null` for all three, consistent with the schema rule that geographic
+precision is never fabricated. This means these three sites will not appear
+as markers on the homepage map, but do appear in search and the site table.
+The raw OS grid reference for Carlisle Road BESS (NT 79334 41139) is
+preserved as sourced text rather than converted to decimal coordinates, to
+avoid introducing an unverified coordinate-transformation error.
+
+All three records reference other KIB IDs not present in this database
+(KIB-0004, KIB-0012) as grid-context cross-references from the original
+research batch. These are referenced but not transferred, for the same
+reason given above: no dossier file for them was supplied to this session.
+
 ## What this means for the live database
 
-The website currently contains exactly the three sites for which complete
-research was supplied: **KIB-0001 Hunterston, KIB-0002 Whitelee, KIB-0003
-Spango Valley.** No other sites were invented to populate the map, per the
-task's explicit instruction not to do so.
+The website now contains six sites: **KIB-0001 Hunterston, KIB-0002
+Whitelee, KIB-0003 Spango Valley, KIB-0005 Auchtertool, KIB-0006 Haspielaw,
+KIB-0007 Coalburn BESS Cluster.** No other sites were invented to populate
+the map or the database, per the task's explicit instruction not to do so.
+KIB-0004 is referenced by name in KIB-0007 but was never supplied to this
+session, so it does not exist in this database.
 
-When further KIB dossiers from the other conversation are exported and
-supplied, follow the "Adding a new KIB record" instructions in the root
-`README.md` — the architecture requires no rebuild, only a new JSON file plus
-one script run.
+When further KIB dossiers are exported and supplied, follow the "Adding a
+new KIB record" instructions in the root `README.md` — the architecture
+requires no rebuild, only a new JSON file plus one script run.
