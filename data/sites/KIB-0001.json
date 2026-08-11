@@ -1,0 +1,670 @@
+{
+  "id": "KIB-0001",
+  "name": "Hunterston",
+  "official_name": "Hunterston (multi-project site — not a single project, see identification_confidence)",
+  "alternative_names": [
+    "Hunterston PARC (Port and Resource Campus)",
+    "Hunterston Estate",
+    "Hunterston Coal Terminal (historical)"
+  ],
+  "site_type": "Multi-use strategic energy/industrial site: nuclear decommissioning + port/marine yard + long-duration energy storage + proposed hyperscale data centre, on land partly owned by Peel Ports and partly by Hunterston Estate",
+  "location": {
+    "description": "Hunterston, North Ayrshire, on the Firth of Clyde, ~4km NW of West Kilbride",
+    "local_authority": "North Ayrshire Council",
+    "region": "Ayrshire"
+  },
+  "coordinates": {
+    "primary": {
+      "lat": 55.7203,
+      "lng": -4.8967,
+      "label": "Hunterston A (site reference point)"
+    },
+    "points": [
+      {
+        "label": "Hunterston A",
+        "lat": 55.7203,
+        "lng": -4.8967,
+        "status": "VERIFIED"
+      },
+      {
+        "label": "Hunterston B",
+        "lat": 55.7221,
+        "lng": -4.8901,
+        "status": "VERIFIED"
+      },
+      {
+        "label": "Western HVDC converter station",
+        "lat": 55.7211,
+        "lng": -4.8853,
+        "status": "VERIFIED"
+      },
+      {
+        "label": "Hunterston Terminal (Fairlie)",
+        "lat": 55.7381,
+        "lng": -4.8664,
+        "status": "VERIFIED"
+      },
+      {
+        "label": "Eneus Energy data centre site boundary",
+        "lat": null,
+        "lng": null,
+        "status": "UNKNOWN",
+        "note": "Described only as \"just north of West Kilbride,\" boundary ~50m from Hunterston Castle. Precise coordinates not sourced."
+      }
+    ]
+  },
+  "site_area": {
+    "text": "Multiple, overlapping figures — not one number. Hunterston PARC (Peel Ports): 320–350 acres (sources disagree). Eneus Energy data centre site: 84–88.16 hectares (sources also disagree by ~4ha).",
+    "status": "CONFLICTING SOURCES"
+  },
+  "current_status": "Mixed — decommissioning (nuclear), under construction/consented (LAES stability island, marine yard), pre-application/EIA scoping (data centre)",
+  "owner": "Split: Peel Ports (PARC/port/marine yard); Nuclear Decommissioning Authority (nuclear-licensed land); Hunterston Estate/Hunter family (agricultural land proposed for the data centre)",
+  "developer_operator": "Nuclear Restoration Services (decommissioning); Highview Power (LAES/LDES); Peel Ports Clydeport (marine yard); Eneus Energy Limited + Revera Energy, in partnership with Hunterston Estate (proposed data centre)",
+  "identification_confidence": {
+    "level": "Medium-High, with an important correction",
+    "notes": "\"Hunterston\" is not one project — it is one place name covering at least four distinct, separately-owned, separately-consented developments. Kilbride's first-pass record on this candidate (previous batch) stated no data centre proposal existed at this site. That was wrong — it existed and was findable; the researcher simply hadn't searched specifically enough. Flagged explicitly per the \"never hide uncertainty\" rule."
+  },
+  "why_it_matters": "Hunterston is the single best test case in the batch for a core Kilbride question: does existing heavy-power infrastructure at a site actually translate into available capacity for a new large load, or does each new development have to build its own connection regardless? It has a 400kV transmission substation, a 2,250MW HVDC interconnector, national development status under NPF4, an actively-funded grid-scale storage project explicitly justified by removing curtailment bottlenecks, and — separately — a proposed hyperscale data centre whose developer has not disclosed how it will actually connect. All four things are true at once, on the same stretch of coast.",
+  "sections": {
+    "land": [
+      {
+        "fact": "Hunterston PARC brownfield area given as 320 acres in three separate Ayrshire Growth Deal/Peel Ports sources (2021–2023)",
+        "status": "SECONDARY-SOURCED, INTERNALLY CONSISTENT",
+        "source": "Ayrshire Growth Deal (x3); Peel Ports"
+      },
+      {
+        "fact": "Hunterston PARC's own current site describes \"over 350 acres of scalable, development-ready land\"",
+        "status": "DEVELOPER CLAIM — postdates the 320-acre figure, may reflect land assembly since 2021–23, or inconsistent messaging. Flagging the discrepancy, not resolving it.",
+        "source": "hunterstonparc.com"
+      },
+      {
+        "fact": "Eneus Energy data centre site: 84 hectares (Change.org petition, Now Ayrshire Radio) vs. 88.16 hectares (APRS)",
+        "status": "CONFLICTING SOURCES — both describe the same proposal; difference may be gross vs. net site area, not resolved this pass",
+        "source": "Change.org; APRS; Now Ayrshire Radio"
+      },
+      {
+        "fact": "Data centre site is Grade 3 agricultural land, \"just north of West Kilbride,\" adjacent to Hunterston Power Station",
+        "status": "VERIFIED (convergent, independent sources)",
+        "source": "APRS"
+      },
+      {
+        "fact": "Site includes/is adjacent to Hunterston Castle — a c.900-year-old peel tower, described by local sources as the oldest castle in Scotland still owned by the family that built it (Hunter family/Clan Hunter); proposed development boundary reported as ~50m from the castle",
+        "status": "VERIFIED (multiple independent sources, consistent)",
+        "source": "APRS; Now Ayrshire Radio"
+      },
+      {
+        "fact": "Some Hunterston land was sold for the nuclear power stations in the 1960s; further land taken by compulsory purchase for industrial development in the 1970s",
+        "status": "SECONDARY-SOURCED",
+        "source": "APRS (local resident account)"
+      },
+      {
+        "fact": "Nuclear-licensed land (Hunterston A) is under care-and-maintenance until c.2072–2080 before full site clearance",
+        "status": "VERIFIED (cross-checked previous pass)",
+        "source": "Wikipedia/NDA"
+      },
+      {
+        "fact": "Historical rejected/undeveloped proposals on Hunterston land: Chevron oil refinery (1969, 1973); a ~£2–3bn coal-fired power station with CCS by Ayrshire Power/Peel Energy Ltd (planning application submitted, outcome of that specific application not confirmed this pass)",
+        "status": "SECONDARY-SOURCED / UNKNOWN OUTCOME",
+        "source": "Wikipedia; BBC (2010)"
+      }
+    ],
+    "grid": {
+      "narrative": "Explicitly separating physical infrastructure from confirmed available capacity, per the schema rule: Hunterston unambiguously has major transmission-class physical grid infrastructure (400kV substation, HVDC interconnector). Whether either the LAES project or the proposed data centre has a confirmed connection with a stated capacity is not established by any source found this pass.",
+      "facts": [
+        {
+          "fact": "Hunterston East 400kV substation exists on site, operated by SP Energy Networks (the Scottish transmission owner for this region)",
+          "status": "VERIFIED (SP Energy Networks own consent notice)",
+          "source": "SP Energy Networks"
+        },
+        {
+          "fact": "First 400kV substations in Scotland were commissioned in 1972 on the line from Hunterston to Neilston, Renfrewshire — i.e. Hunterston has been a top-tier transmission node for over 50 years",
+          "status": "VERIFIED",
+          "source": "Wikipedia (cross-checked, standard reference fact)"
+        },
+        {
+          "fact": "Western HVDC Link converter station is sited at Hunterston: 2,250MW capacity, 600kV DC, 422km subsea cable to Flintshire Bridge, Wales; owned jointly by National Grid plc and ScottishPower Transmission; commissioned Nov 2019",
+          "status": "VERIFIED",
+          "source": "Wikipedia (cross-checked against known infrastructure project, high confidence)"
+        },
+        {
+          "fact": "Eneus Energy's data centre proposal states it will \"harness Scotland's plentiful renewable energy resources through a high-voltage transmission connection\" and that its design includes two new substations, drainage systems and access roads",
+          "status": "DEVELOPER CLAIM — UNVERIFIED. No confirmed connection point, voltage, or available capacity figure disclosed by the developer.",
+          "source": "Eneus Energy; Now Ayrshire Radio"
+        },
+        {
+          "fact": "CAPACITY (spare/available at Hunterston East 400kV substation)",
+          "status": "UNKNOWN",
+          "source": null
+        },
+        {
+          "fact": "Connection queue position for either the Highview or Eneus projects",
+          "status": "UNKNOWN",
+          "source": null
+        }
+      ]
+    },
+    "power_generation": {
+      "assets": [
+        {
+          "asset": "Hunterston A",
+          "technology": "Magnox nuclear",
+          "capacity": "~300 MWe (historical)",
+          "status": "Decommissioning, shut 1990",
+          "distance": "On site",
+          "source": "Wikipedia/ONR"
+        },
+        {
+          "asset": "Hunterston B",
+          "technology": "AGR nuclear",
+          "capacity": "~1,248 MWe (historical)",
+          "status": "Decommissioning, shut 2021/22",
+          "distance": "On site",
+          "source": "World Nuclear News"
+        },
+        {
+          "asset": "Highview LDES \"Hunterston\"",
+          "technology": "Hybrid liquid-air + lithium-ion storage",
+          "capacity": "3.2 GWh storage / 300 MW output / 12.5hr duration (full build); Phase 1 \"stability island\" only, operational target Aug 2026; full LAES system targeted 2027",
+          "status": "Section 36 application in progress (LAES); grid-connection infrastructure already consented via North Ayrshire Council (2023)",
+          "distance": "On site (Peel Ports land)",
+          "source": "Highview Power (developer primary — but figures are specific, technical, and consistent across the company's own project page and independent trade press, so treated as high-confidence developer data, not marked VERIFIED)"
+        },
+        {
+          "asset": "Aberdeen Bay / other offshore wind",
+          "technology": "—",
+          "capacity": "Not assessed this pass for Hunterston specifically",
+          "status": "—",
+          "distance": "—",
+          "source": "—"
+        }
+      ],
+      "notes": "Highview's own stated rationale for siting at Hunterston: to provide grid stability services and explicitly to help remove the grid bottlenecks currently limiting Scottish renewable generation — i.e. this project's own justification is a curtailment-reduction mechanism, not merely co-location for its own sake. This is a DEVELOPER CLAIM but is the kind of explicit, falsifiable claim worth tracking against future NESO curtailment data at this boundary."
+    },
+    "planning": [
+      {
+        "item": "Highview LAES — grid connection/stability island infrastructure",
+        "detail": "Planning permission secured via North Ayrshire Council, 2023",
+        "status": "VERIFIED",
+        "source": "Highview FAQ document"
+      },
+      {
+        "item": "Highview LAES — full liquid air energy storage facility",
+        "detail": "Section 36 application to Scottish Ministers via Energy Consents Unit (required as capacity exceeds 50MW); public feedback window closed 2 Apr [year unconfirmed, appears 2026 given document dating]",
+        "status": "VERIFIED (process stage)",
+        "source": "Highview Power"
+      },
+      {
+        "item": "Hunterston PARC",
+        "detail": "Designated a Strategic Development Area under National Planning Framework 4 (NPF4), and Hunterston PARC specifically has been granted \"national development\" status",
+        "status": "VERIFIED (developer states this, consistent with the site's known NPF3/NPF4 strategic designation carried over from earlier searches)",
+        "source": "Highview FAQ; hunterstonparc.com"
+      },
+      {
+        "item": "Marine yard redevelopment (Peel Ports Clydeport)",
+        "detail": "Planning permission approved Dec 2024; £150M project; developer claims £3.5bn associated investment and 5,000+ jobs at full realisation",
+        "status": "VERIFIED (permission) / DEVELOPER CLAIM (investment and jobs figures)",
+        "source": "New Civil Engineer"
+      },
+      {
+        "item": "Eneus Energy Hunterston Data Centre",
+        "detail": "EIA Scoping Report submitted to North Ayrshire Council, Feb 2026. As of the most recent source (5 May 2026), North Ayrshire Council had not yet decided whether a full EIA is required. No planning application reference number found this pass.",
+        "status": "VERIFIED (scoping stage) / reference number UNKNOWN",
+        "source": "APRS"
+      },
+      {
+        "item": "Scottish Enterprise-identified alternative brownfield site (\"old coal yards\")",
+        "detail": "~1km north of the Eneus site, previously shortlisted by Scottish Enterprise for data centre use",
+        "status": "SECONDARY-SOURCED — raised by APRS as an argument against using the agricultural/heritage site",
+        "source": "APRS"
+      }
+    ],
+    "connectivity": {
+      "fibre": {
+        "text": "UNKNOWN for all four projects — no fibre provider, backbone route, or subsea cable landing information found this pass.",
+        "status": "UNKNOWN"
+      },
+      "road": {
+        "text": "Site accessed via the A78 coast road (inferred from location, not independently sourced this pass — flagged as unconfirmed rather than stated as fact).",
+        "status": "UNCONFIRMED / INFERRED"
+      },
+      "rail": {
+        "text": "Hunterston previously had a dedicated railhead built for the Hunterston Terminal ore-handling operation. Current operational status of that rail link is unknown.",
+        "status": "VERIFIED (historical existence) / UNKNOWN (current status)",
+        "source": "Wikipedia"
+      },
+      "port": {
+        "text": "Hunterston Terminal, Fairlie — deep-water ore/coal-handling terminal, opened 1979, operated by Peel Group (via Clydeport). Described by North Ayrshire Council/Ayrshire Growth Deal materials as Scotland's largest strategic deep-water port. Current active cargo throughput UNKNOWN this pass.",
+        "status": "VERIFIED (existing, historically operational asset)"
+      }
+    },
+    "water": {
+      "cooling_process_water": {
+        "text": "Not researched this pass for any of the four projects.",
+        "status": "UNKNOWN"
+      },
+      "geographic_proximity": {
+        "text": "Coastal site on the Firth of Clyde (used historically as cooling water source for the nuclear stations).",
+        "status": "VERIFIED geographic fact"
+      },
+      "usable_permitted_supply": {
+        "text": "Per the schema rule, geographic proximity to the Firth of Clyde is not evidence of a usable, permitted water supply for any new development, and this is not treated as such.",
+        "status": "UNKNOWN"
+      },
+      "flood_risk": {
+        "text": "Not researched this pass.",
+        "status": "UNKNOWN"
+      }
+    },
+    "community": {
+      "independent_evidence": [
+        "A Change.org petition (\"Protect Hunterston's Coast, Countryside and Heritage\") opposes the Eneus Energy data centre specifically, citing loss of agricultural land, impacts on Firth of Clyde marine ecosystems and wildlife (seabirds, migratory birds, marine mammals), and harm to Hunterston Castle and Portencross Castle. Signature count not captured this pass. (Change.org)",
+        "Clan Hunter members staged a protest at the annual Clan Hunter Gathering (26 July [2026]) specifically against the data centre proposal, drawing attendees from North America and the Netherlands — an unusual, internationally-distributed opposition base tied to the castle's clan-heritage significance rather than a conventional local-resident objection. (Now Ayrshire Radio)",
+        "Local residents raised additional concerns about archaeological potential and cited existing industrial pollution history in the area (West Kilbride/Fairlie). (Change.org; APRS, two articles; Now Ayrshire Radio)",
+        "On the Highview/LAES project: no community objection evidence found this pass — genuinely absent from what was searched, not confirmed as \"no opposition exists.\" Council commentary found is explicitly supportive (a North Ayrshire cabinet member is quoted welcoming the investment)."
+      ],
+      "developer_claims": [
+        "Investment \"expected to exceed £10 billion\" — DEVELOPER CLAIM — UNVERIFIED, and a strikingly large figure relative to the site's undisclosed MW capacity; flagged for scrutiny rather than repetition. (Eneus Energy)",
+        "More than 1,000 construction jobs, plus unspecified \"significant\" permanent operational jobs — DEVELOPER CLAIM — UNVERIFIED. (Eneus Energy)",
+        "Closed-loop cooling \"to minimise water consumption\" — DEVELOPER CLAIM — UNVERIFIED. (Eneus Energy)"
+      ],
+      "notes": "Not researched this pass: any independent local-authority or NatureScot/SEPA consultation response to either project."
+    },
+    "other_infrastructure": [
+      "Hunterston Terminal — former iron ore/coal deep-water port and railhead (historical, Peel Group/Clydeport)",
+      "A former oil-platform construction yard operated on site 1978–1983; a Trident submarine dry dock 1988–1993; a Gravity Base Tank facility 1993–1996 (all historical, now inactive — Wikipedia)",
+      "Western HVDC Link converter station (see Grid section)",
+      "No existing data centres identified on site (the Eneus proposal would be the first)"
+    ]
+  },
+  "timeline": [
+    {
+      "date": "1964 / 1976",
+      "event": "Hunterston A / Hunterston B commissioned",
+      "source": "Wikipedia/ONR"
+    },
+    {
+      "date": "1972",
+      "event": "First 400kV substations in Scotland commissioned at Hunterston (line to Neilston)",
+      "source": "Wikipedia"
+    },
+    {
+      "date": "1990",
+      "event": "Hunterston A shut down",
+      "source": "Wikipedia"
+    },
+    {
+      "date": "~2010",
+      "event": "Ayrshire Power (Peel Energy Ltd) submits planning application for ~£3bn coal-fired CCS power station at Hunterston",
+      "source": "BBC"
+    },
+    {
+      "date": "2019 (Nov)",
+      "event": "Western HVDC Link formally commissioned",
+      "source": "Wikipedia"
+    },
+    {
+      "date": "2021 (Sep)",
+      "event": "North Ayrshire Council, Peel Ports and Scottish Enterprise sign MoU on Hunterston PARC development",
+      "source": "Ayrshire Growth Deal / Peel Ports"
+    },
+    {
+      "date": "2021/22",
+      "event": "Both Hunterston B reactors shut down",
+      "source": "World Nuclear News"
+    },
+    {
+      "date": "2023",
+      "event": "North Ayrshire Council grants planning permission for Highview's grid-stability-island connection infrastructure",
+      "source": "Highview"
+    },
+    {
+      "date": "2024 (Dec)",
+      "event": "Planning permission approved for £150M Peel Ports Clydeport marine yard redevelopment",
+      "source": "New Civil Engineer"
+    },
+    {
+      "date": "2026 (Feb)",
+      "event": "Eneus Energy submits EIA Scoping Report for Hunterston Data Centre",
+      "source": "APRS"
+    },
+    {
+      "date": "2026 (Apr 1)",
+      "event": "Hunterston B formally relicensed from EDF to Nuclear Restoration Services",
+      "source": "ONR"
+    },
+    {
+      "date": "2026 (~Apr)",
+      "event": "Highview public feedback window on LAES proposal closes",
+      "source": "Highview"
+    },
+    {
+      "date": "2026 (May 5)",
+      "event": "North Ayrshire Council has still not decided whether Eneus data centre requires a full EIA (as of this source date)",
+      "source": "APRS"
+    },
+    {
+      "date": "2026 (Jul 26)",
+      "event": "Clan Hunter protest against data centre at annual Gathering",
+      "source": "Now Ayrshire Radio"
+    },
+    {
+      "date": "2026 (Aug, ongoing)",
+      "event": "Highview targets Phase 1 \"stability island\" operational",
+      "source": "Highview"
+    }
+  ],
+  "derived_data": [
+    {
+      "claim": "Distance from Eneus Energy data centre site to Hunterston East 400kV substation",
+      "status": "DERIVED BY KILBRIDE — NOT CALCULABLE, because the data centre site's own coordinates are UNKNOWN (only \"just north of West Kilbride\" / \"~50m from Hunterston Castle\" is known, and Hunterston Castle's coordinates were not sourced this pass either)."
+    },
+    {
+      "claim": "Distance from Highview LDES site to Hunterston East 400kV substation",
+      "status": "DERIVED BY KILBRIDE — likely very short (both are within Hunterston PARC / Peel Ports land) but not calculated from confirmed coordinates this pass."
+    },
+    {
+      "claim": "All other distance metrics",
+      "status": "NOT YET CALCULATED — coordinate precision insufficient for the newer (data centre, LAES) developments specifically."
+    }
+  ],
+  "opportunities": [
+    "Flexible/storage co-location: already happening (Highview), and explicitly justified by the developer as a curtailment-reduction mechanism — this is the one claim in this whole record with a stated, falsifiable rationale tied to Kilbride's core thesis.",
+    "Brownfield/marine industrial reuse: actively underway (Peel Ports marine yard, £150M).",
+    "Large flexible load (data centre): proposed, but with grid connection basis undisclosed — evidence does not yet support calling this a confirmed opportunity rather than an unresolved proposal."
+  ],
+  "constraints": [
+    {
+      "constraint": "Heritage proximity (Hunterston Castle, ~50m from data centre boundary; Portencross Castle also cited)",
+      "type": "KNOWN CONSTRAINT",
+      "basis": "Multiple independent sources"
+    },
+    {
+      "constraint": "Grade 3 agricultural land use / loss of farmland",
+      "type": "KNOWN CONSTRAINT (as an objection ground; planning weight not assessed this pass)",
+      "basis": "APRS, Change.org"
+    },
+    {
+      "constraint": "Marine/coastal ecology (Firth of Clyde)",
+      "type": "POTENTIAL CONSTRAINT — raised by objectors, not yet assessed by any environmental authority in sources found",
+      "basis": "Change.org"
+    },
+    {
+      "constraint": "Undisclosed energy demand in the EIA scoping report",
+      "type": "KNOWN CONSTRAINT flagged specifically by APRS as a gap in the developer's own environmental assessment",
+      "basis": "APRS"
+    },
+    {
+      "constraint": "Nuclear-licensed land restrictions on adjacent parcels (Hunterston A/B) until full site clearance (2072–2080)",
+      "type": "KNOWN CONSTRAINT for those specific parcels only — does not necessarily apply to the separately-owned Eneus/Hunterston Estate land",
+      "basis": "Wikipedia/NDA"
+    },
+    {
+      "constraint": "Land-area and site-boundary figures disagree by source (320 vs 350+ acres; 84 vs 88.16 hectares)",
+      "type": "POTENTIAL DATA QUALITY CONSTRAINT for Kilbride itself, not a development constraint",
+      "basis": "This research pass"
+    }
+  ],
+  "intelligence_summary": {
+    "what_we_know": [
+      "Hunterston has held 400kV transmission-class grid infrastructure since 1972, plus a 2,250MW HVDC interconnector to Wales commissioned 2019.",
+      "A funded, named grid-storage project (Highview, >£500m raised company-wide, £130m for this site's Phase 1) is under active construction, explicitly justified as a curtailment-reduction asset.",
+      "A separate proposed hyperscale data centre (Eneus Energy + Revera Energy, with Hunterston Estate) exists, is at EIA scoping stage, and has drawn organised, heritage-motivated community opposition — but has not disclosed its own MW demand or confirmed grid connection.",
+      "These are legally and physically distinct projects on adjoining/overlapping land under different ownership (Peel Ports vs. Hunterston Estate vs. NDA) — a single \"Hunterston\" Kilbride record risks conflating them, and at least one existing external tracker (APRS's own aggregate MW total) appears to have done exactly that by substituting the Highview storage capacity for the (undisclosed) data centre capacity."
+    ],
+    "what_we_dont_know": [
+      "Whether the Eneus data centre has any confirmed grid connection or capacity allocation at all.",
+      "Actual current spare capacity at Hunterston East 400kV substation.",
+      "Fibre and water infrastructure for any of the projects.",
+      "The outcome of the historical Ayrshire Power coal-CCS application — whether refused, withdrawn, or lapsed."
+    ],
+    "what_changed_recently": "The previous (batch) pass on this candidate found no data centre proposal at Hunterston. This deeper pass found one, at EIA scoping stage since February 2026, with active organised opposition as of July 2026. This is a material correction, not an update.",
+    "further_investigation": [
+      "Confirm/obtain Eneus Energy's actual proposed MW capacity (via the EIA Scoping Report itself, if publicly accessible on the North Ayrshire Council planning portal).",
+      "Confirm coordinates/boundary for the data centre site specifically.",
+      "Check NESO connection queue data for both Highview and Eneus at this location.",
+      "Establish whether the \"old coal yards\" alternative site APRS references is a formally identified Kilbride candidate in its own right.",
+      "Resolve the 320-vs-350-acre and 84-vs-88.16-hectare discrepancies against a primary planning document."
+    ],
+    "overall_confidence": "MEDIUM. Grid and generation infrastructure facts are strong (multiple independent, technically specific sources). Planning and community facts for the data centre are well-sourced and convergent. The two largest gaps — actual data centre capacity and confirmed connection capacity — are gaps in the public record itself, not gaps in this research pass."
+  },
+  "sources": [
+    {
+      "source_id": "S1",
+      "title": "Hunterston B Nuclear Power Station (petition debate)",
+      "organisation": "UK Parliament Hansard",
+      "date": "7 Dec 2020",
+      "classification": "Primary",
+      "claims_supported": "Site strategic status, job numbers, port/rail/grid",
+      "url": "https://hansard.parliament.uk/commons/2020-12-07/debates/20120763000077/HunterstonBNuclearPowerStation"
+    },
+    {
+      "source_id": "S2",
+      "title": "Hunterston A / B nuclear power station",
+      "organisation": "Wikipedia",
+      "date": "ongoing",
+      "classification": "Secondary",
+      "claims_supported": "Nuclear technical facts, coordinates, historical proposals",
+      "url": null
+    },
+    {
+      "source_id": "S3",
+      "title": "Hunterston B site relicensed for decommissioning",
+      "organisation": "World Nuclear News",
+      "date": "19 Mar 2026",
+      "classification": "Secondary (trade press)",
+      "claims_supported": "Relicensing date, MWe figures",
+      "url": "https://www.world-nuclear-news.org/articles/hunterston-b-site-relicensed-for-decommissioning"
+    },
+    {
+      "source_id": "S4",
+      "title": "Hunterston B site page",
+      "organisation": "Office for Nuclear Regulation",
+      "date": "current",
+      "classification": "Primary (regulator)",
+      "claims_supported": "Regulatory/licensing status",
+      "url": "https://www.onr.org.uk/our-work/what-we-regulate/sellafield-decommissioning-fuel-and-waste/sites/hunterston-b"
+    },
+    {
+      "source_id": "S5",
+      "title": "Proposed downleads at Hunterston East 400kv substation",
+      "organisation": "SP Energy Networks",
+      "date": "current",
+      "classification": "Primary (transmission owner)",
+      "claims_supported": "Substation name, voltage, operator",
+      "url": "https://www.spenergynetworks.co.uk/pages/proposed_downleads_at_hunterston_east_400kv_substation.aspx"
+    },
+    {
+      "source_id": "S6",
+      "title": "High-voltage substations in the United Kingdom",
+      "organisation": "Wikipedia",
+      "date": "ongoing",
+      "classification": "Secondary",
+      "claims_supported": "1972 first-Scottish-400kV fact",
+      "url": "https://en.wikipedia.org/wiki/High-voltage_substations_in_the_United_Kingdom"
+    },
+    {
+      "source_id": "S7",
+      "title": "Western HVDC Link",
+      "organisation": "Wikipedia",
+      "date": "ongoing",
+      "classification": "Secondary",
+      "claims_supported": "HVDC capacity, ownership, commissioning date",
+      "url": "https://en.wikipedia.org/wiki/Western_HVDC_Link"
+    },
+    {
+      "source_id": "S8",
+      "title": "Partners sign up to move forward with Hunterston plans",
+      "organisation": "Peel Ports",
+      "date": "Sep 2021",
+      "classification": "Primary (developer)",
+      "claims_supported": "PARC acreage, MoU partners",
+      "url": "https://www.peelports.com/news-articles/partners-sign-up-to-move-forward-with-hunterston-plans/"
+    },
+    {
+      "source_id": "S9",
+      "title": "Hunterston Strategic Development Area",
+      "organisation": "Ayrshire Growth Deal",
+      "date": "Jan 2022",
+      "classification": "Primary (public partnership)",
+      "claims_supported": "NPF3 designation, funding, partners",
+      "url": "https://www.ayrshiregrowthdeal.co.uk/service/hunterston-port-resource-centre/"
+    },
+    {
+      "source_id": "S10",
+      "title": "Hunterston PARC (site)",
+      "organisation": "hunterstonparc.com",
+      "date": "current",
+      "classification": "Primary (developer)",
+      "claims_supported": "350+ acre claim, vision",
+      "url": "https://www.hunterstonparc.com/",
+      "url_confidence_note": "URL points to the developer's homepage rather than a specific subpage."
+    },
+    {
+      "source_id": "S11",
+      "title": "Plan for £150M redevelopment of Hunterston marine yard",
+      "organisation": "New Civil Engineer",
+      "date": "4 Dec 2024",
+      "classification": "Secondary (trade press)",
+      "claims_supported": "Marine yard planning approval, investment claim",
+      "url": "https://www.newcivilengineer.com/latest/plan-for-150m-redevelopment-of-hunterston-marine-yard-into-renewable-hub-approved-04-12-2024/"
+    },
+    {
+      "source_id": "S12",
+      "title": "Hunterston Terminal",
+      "organisation": "Wikipedia",
+      "date": "ongoing",
+      "classification": "Secondary",
+      "claims_supported": "Port history, coordinates",
+      "url": "https://en.wikipedia.org/wiki/Hunterston_Terminal"
+    },
+    {
+      "source_id": "S13",
+      "title": "Highview secures £130m funding for LDES",
+      "organisation": "Power Technology",
+      "date": "11 Nov 2025",
+      "classification": "Secondary (trade press)",
+      "claims_supported": "Funding, jobs, site details",
+      "url": "https://www.power-technology.com/news/highview-secures-130m-funding-ldes/"
+    },
+    {
+      "source_id": "S14",
+      "title": "Highview Surpasses Half a Billion Pounds…",
+      "organisation": "Highview Power (BusinessWire release)",
+      "date": "24 Nov 2025",
+      "classification": "Primary (developer)",
+      "claims_supported": "Funding, phase timeline",
+      "url": "https://www.businesswire.com/news/home/20251110590267/en/Highview-Surpasses-Half-a-Billion-Pounds-of-Funding-With-Latest-%C2%A3130M-Capital-Raise-for-Phase-One-of-Long-Duration-Energy-Storage-Facility-at-Hunterston-Ayrshire",
+      "url_confidence_note": "URL confidence: medium — date on the release page (10 Nov 2025) differs slightly from this record's listed date (24 Nov 2025); same release, discrepancy not resolved."
+    },
+    {
+      "source_id": "S15",
+      "title": "Projects — Highview Power",
+      "organisation": "Highview Power",
+      "date": "current",
+      "classification": "Primary (developer)",
+      "claims_supported": "3.2GWh/300MW/12.5hr specs, curtailment rationale",
+      "url": "https://highviewpower.com/projects/"
+    },
+    {
+      "source_id": "S16",
+      "title": "Hunterston",
+      "organisation": "Highview Power",
+      "date": "7 May 2026",
+      "classification": "Primary (developer)",
+      "claims_supported": "Section 36 process, NPF4 designation",
+      "url": "https://highviewpower.com/hunterston/",
+      "url_confidence_note": "URL confidence: medium — matched by content/topic, exact page date not independently re-verified."
+    },
+    {
+      "source_id": "S17",
+      "title": "Highview's Hunterston LDES facility FAQ",
+      "organisation": "Highview Power",
+      "date": "Mar 2026",
+      "classification": "Primary (developer)",
+      "claims_supported": "Planning process detail, 320-acre figure",
+      "url": "https://highviewpower.com/wp-content/uploads/2026/03/FAQ.pdf"
+    },
+    {
+      "source_id": "S18",
+      "title": "Hunterston (place)",
+      "organisation": "Wikipedia",
+      "date": "ongoing",
+      "classification": "Secondary",
+      "claims_supported": "Historical proposals (Chevron, coal CCS, construction yards)",
+      "url": "https://en.wikipedia.org/wiki/Hunterston"
+    },
+    {
+      "source_id": "S19",
+      "title": "Hunterston coal power plan submitted to ministers",
+      "organisation": "BBC",
+      "date": "~2010",
+      "classification": "Secondary (news)",
+      "claims_supported": "Ayrshire Power/Peel Energy CCS proposal",
+      "url": "https://feeds.bbci.co.uk/news/10208275",
+      "url_confidence_note": "URL confidence: medium — BBC feed-redirect link, not a fetch-confirmed canonical article URL."
+    },
+    {
+      "source_id": "S20",
+      "title": "Protect Hunterston's Coast, Countryside and Heritage (petition)",
+      "organisation": "Change.org",
+      "date": "5 Jun 2026",
+      "classification": "Secondary (campaign — primary for the objection text itself)",
+      "claims_supported": "Data centre site area, objection grounds",
+      "url": "https://www.change.org/p/protect-hunterston-s-coast-countryside-and-heritage-reject-the-hyperscale-data-centre"
+    },
+    {
+      "source_id": "S21",
+      "title": "Hunterston Data Centre",
+      "organisation": "Action to Protect Rural Scotland (APRS)",
+      "date": "5 May 2026",
+      "classification": "Secondary (campaign group, but sources primary planning stage facts)",
+      "claims_supported": "EIA scoping status, site area, developer name, building scale",
+      "url": "https://aprs.scot/hunterston-data-centre/"
+    },
+    {
+      "source_id": "S22",
+      "title": "'Defend your Castle' protesters tell Hunter Clan…",
+      "organisation": "APRS",
+      "date": "~late Jul 2026",
+      "classification": "Secondary",
+      "claims_supported": "Community opposition detail, castle distance",
+      "url": "https://aprs.scot/press-release/locals-protest-hunter-clan-gathering-over-estate-plans-for-hyperscale-data-centre/"
+    },
+    {
+      "source_id": "S23",
+      "title": "Hunterston data centre plans prompt protests",
+      "organisation": "Now Ayrshire Radio",
+      "date": "~late Jul 2026",
+      "classification": "Secondary (local news)",
+      "claims_supported": "Protest event, substations detail, jobs framing",
+      "url": "https://www.nowayrshireradio.co.uk/hunterston-data-centre-plans-prompt-protests/"
+    },
+    {
+      "source_id": "S24",
+      "title": "Hunterston Data Centre",
+      "organisation": "Eneus Energy",
+      "date": "current",
+      "classification": "Primary (developer)",
+      "claims_supported": "Developer's own claims — investment, jobs, cooling approach",
+      "url": "https://eneusenergy.com/hunterston"
+    },
+    {
+      "source_id": "S25",
+      "title": "Data Centre Map",
+      "organisation": "APRS",
+      "date": "1 Mar 2026",
+      "classification": "Secondary (aggregator)",
+      "claims_supported": "Cross-site MW estimate methodology (flagging their Hunterston/BESS conflation)",
+      "url": "https://aprs.scot/data-centre-map/"
+    },
+    {
+      "source_id": "S26",
+      "title": "Business team help secure investment at Hunterston",
+      "organisation": "North Ayrshire Council",
+      "date": "current",
+      "classification": "Primary (local authority)",
+      "claims_supported": "Council statement, jobs figures for Highview",
+      "url": "https://www.north-ayrshire.gov.uk/news/business-team-help-secure-investment-at-hunterston"
+    }
+  ]
+}

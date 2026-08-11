@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>About — Kilbride Systems</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="wordmark">KILBRIDE<span class="dot">·</span>SYSTEMS <small>Infrastructure Intelligence</small></div>
+      <nav class="main-nav">
+        <a href="index.html">Map</a>
+        <a href="index.html#sites">Sites</a>
+        <a href="methodology.html">Methodology</a>
+        <a href="about.html">About</a>
+        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark/light theme">◐ theme</button>
+      </nav>
+    </div>
+  </header>
+
+  <div class="detail-header">
+    <h1>About Kilbride Systems</h1>
+    <div class="official-name">What this is, what it isn't, and how the database grows</div>
+  </div>
+
+  <div class="detail-body">
+    <section>
+      <div class="section-title">The problem</div>
+      <p>Anyone trying to answer "where could a large new electricity load — or a large new generation or
+      storage asset — actually be sited in Scotland?" currently has to piece together grid, land, planning and
+      community information scattered across regulator filings, developer press releases, trade press, local
+      news and campaign groups, while separating what a developer <em>says</em> is possible from what is
+      independently confirmed. Kilbride Systems does this work once, transparently, per site — and keeps
+      doing it as sites change.</p>
+    </section>
+
+    <section>
+      <div class="section-title">What this database currently contains</div>
+      <p>Every KIB record on this site was transcribed in full from completed Kilbride research — no site was
+      invented to populate the map, and no unknown was filled in with a guess. A full account of exactly what
+      was transferred into this database, and what could not be (and why), is kept in
+      <code>research/TRANSFER_LOG.md</code> in the project repository.</p>
+    </section>
+
+    <section>
+      <div class="section-title">Data integrity</div>
+      <p>The website visually distinguishes six confidence categories — Verified, Developer claim, Secondary
+      source, Conflicting sources, Derived by Kilbride, and Unknown — rather than presenting all information as
+      equally certain. See the <a href="methodology.html">Methodology</a> page for the full definitions.</p>
+    </section>
+
+    <section>
+      <div class="section-title">How the database grows</div>
+      <p>Adding a new site (e.g. <code>KIB-0004</code>) means adding one JSON record to
+      <code>data/sites/</code> and running one script to regenerate the site index — no rebuild of the website
+      itself is required. Full instructions are in the project's root <code>README.md</code>.</p>
+    </section>
+
+    <section>
+      <div class="section-title">Roadmap</div>
+      <p>The current release is deliberately a minimal proof of the database concept: search, a map, and
+      structured site records. Future intelligence layers under consideration — not yet built — include grid
+      capacity and transmission constraints, renewable generation and curtailment tracking, fibre, water,
+      environmental constraints, industrial demand, and dedicated views for data centres, battery storage,
+      hydrogen, ports, waste infrastructure and transport infrastructure.</p>
+    </section>
+  </div>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div>© Kilbride Systems. Research database — not investment or planning advice.</div>
+      <nav>
+        <a href="index.html">Map</a>
+        <a href="methodology.html">Methodology</a>
+      </nav>
+    </div>
+  </footer>
+  <script src="js/theme.js"></script>
+</body>
+</html>

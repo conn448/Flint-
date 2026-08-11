@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Methodology — Kilbride Systems</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="wordmark">KILBRIDE<span class="dot">·</span>SYSTEMS <small>Infrastructure Intelligence</small></div>
+      <nav class="main-nav">
+        <a href="index.html">Map</a>
+        <a href="index.html#sites">Sites</a>
+        <a href="methodology.html">Methodology</a>
+        <a href="about.html">About</a>
+        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark/light theme">◐ theme</button>
+      </nav>
+    </div>
+  </header>
+
+  <div class="detail-header">
+    <h1>Methodology</h1>
+    <div class="official-name">How Kilbride Systems researches and labels a site record</div>
+  </div>
+
+  <div class="detail-body">
+    <section>
+      <div class="section-title">What Kilbride Systems is</div>
+      <p>Kilbride Systems is an infrastructure intelligence database. Its core product question is:
+      <strong>"Find where major infrastructure can actually be built."</strong></p>
+      <p>Scotland has a lot of public and semi-public information about grid capacity, land, generation,
+      planning history and community reaction to major developments (data centres, battery storage, wind,
+      nuclear decommissioning, ports, and more) — but it is scattered across regulator filings, developer
+      press releases, trade press, local news, campaign groups and council records. Kilbride's job is to pull
+      that together per site, keep every claim attached to its source, and be explicit about what is actually
+      confirmed versus merely claimed, versus simply unknown.</p>
+      <p>Kilbride is <strong>not</strong> a lead-generation or marketing site for developers. It is closer to an
+      open-source intelligence (OSINT) product: a researcher's working file, made public, with its uncertainty
+      intact.</p>
+    </section>
+
+    <section>
+      <div class="section-title">Confidence categories</div>
+      <div class="fact-list">
+        <div class="fact-item"><span class="badge badge-verified">Verified</span><div class="fact-text">Corroborated by an independent, credible source (often a regulator, transmission owner, or cross-checked reference) — or by multiple independent sources agreeing.</div></div>
+        <div class="fact-item"><span class="badge badge-developer_claim">Developer claim</span><div class="fact-text">Stated only by the project's own developer/promoter. May well be true, but has not been independently corroborated. Always labelled as such, never silently upgraded to Verified.</div></div>
+        <div class="fact-item"><span class="badge badge-secondary">Secondary source</span><div class="fact-text">Reported by a secondary source (trade press, campaign group, local news, Wikipedia, etc.) rather than a primary/regulatory source, or not yet cross-checked against a primary document.</div></div>
+        <div class="fact-item"><span class="badge badge-conflicting">Conflicting sources</span><div class="fact-text">Two or more sources disagree on the same fact. Both/all versions are preserved and the discrepancy is stated explicitly — Kilbride does not average, guess, or silently pick one.</div></div>
+        <div class="fact-item"><span class="badge badge-derived">Derived by Kilbride</span><div class="fact-text">Calculated or inferred by Kilbride from other data (e.g. a distance between two coordinates), not stated directly by any source. Always labelled as derived.</div></div>
+        <div class="fact-item"><span class="badge badge-unknown">Unknown</span><div class="fact-text">Not established by any source found. Displayed as "UNKNOWN — not yet researched" rather than omitted or guessed at.</div></div>
+      </div>
+      <p style="margin-top:16px;">A single fact can carry a compound status, e.g. <em>"VERIFIED (permission) / DEVELOPER CLAIM (investment and jobs figures)"</em> — the schema preserves this instead of forcing one label onto a mixed claim, which is why some facts on site pages show more than one badge at once.</p>
+    </section>
+
+    <section>
+      <div class="section-title">Core rules that shape every record</div>
+      <ol style="font-size:14px;">
+        <li><strong>Never hide uncertainty.</strong> If a research pass corrects an earlier one, the record says so explicitly, rather than quietly overwriting the earlier claim.</li>
+        <li><strong>Physical infrastructure ≠ confirmed available capacity.</strong> A site having a substation nearby does not mean a new development has, or will get, a connection to it. Grid sections always separate "infrastructure that exists" from "capacity confirmed as available."</li>
+        <li><strong>Developer claims are labelled, not upgraded.</strong> Even highly specific, technical, internally-consistent developer figures are kept labelled as developer-sourced unless independently corroborated.</li>
+        <li><strong>Conflicts are shown, not resolved by guessing.</strong> Where sources disagree, both figures are recorded along with a note on the disagreement, rather than averaging or silently picking one.</li>
+        <li><strong>Geographic proximity is not evidence of resource availability.</strong> Coastal proximity is not treated as evidence of usable water supply; nearby transmission infrastructure is not treated as evidence of spare capacity.</li>
+        <li><strong>Derived data is always labelled</strong>, including when a derivation was <em>not</em> possible — the record states why, rather than omitting the line entirely.</li>
+        <li><strong>Every record ends with an intelligence summary</strong>: what is known, what is still unknown, what changed since the last pass, and a ranked list of what to investigate next.</li>
+      </ol>
+    </section>
+
+    <section>
+      <div class="section-title">Site IDs</div>
+      <p>Every candidate site is assigned a stable ID (<code>KIB-0001</code>, <code>KIB-0002</code>, …) in the order it
+      was first researched. The ID never changes. A record may cover multiple legally and physically distinct
+      projects under one place name — when that happens, the record says so explicitly rather than silently
+      picking one project to represent the site. Naming collisions with unrelated places are also flagged
+      explicitly where found.</p>
+    </section>
+
+    <section>
+      <div class="section-title">Source classification</div>
+      <p>Every source cited in a record is classified Primary or Secondary, with a brief note on why (e.g.
+      "Primary (regulator)", "Secondary (trade press)"). Primary does not automatically mean more reliable for
+      every purpose — a developer's own site is a primary source for what the developer claims, but not for
+      whether that claim is independently true. Source classification and claim status are kept as separate
+      questions for this reason.</p>
+    </section>
+
+    <section>
+      <div class="section-title">Full schema reference</div>
+      <p>The complete field-by-field schema used for every site record is documented in the repository at
+      <code>data/schema/SCHEMA.md</code>, alongside a machine-readable <code>site.schema.json</code>. The full
+      methodology note (including what this approach deliberately does not do) is at
+      <code>methodology/README.md</code>.</p>
+    </section>
+  </div>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div>© Kilbride Systems. Research database — not investment or planning advice.</div>
+      <nav>
+        <a href="index.html">Map</a>
+        <a href="about.html">About / Data integrity</a>
+      </nav>
+    </div>
+  </footer>
+  <script src="js/theme.js"></script>
+</body>
+</html>

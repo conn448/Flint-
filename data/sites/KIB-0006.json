@@ -1,0 +1,171 @@
+{
+  "id": "KIB-0006",
+  "name": "Haspielaw",
+  "official_name": "Haspielaw Farm Data Centre (not a developer-branded project name — no such name found, unlike Apatura's other sites, e.g. \"Ravenscraig\")",
+  "alternative_names": ["Land at Haspielaw Farm (descriptive reference only, from the one structured source that names it)"],
+  "site_type": "Proposed hyperscale data centre",
+  "location": {
+    "description": "Land at Haspielaw Farm, ML3 8RX, South Lanarkshire (Hamilton area)",
+    "local_authority": "South Lanarkshire Council",
+    "region": "South Lanarkshire"
+  },
+  "coordinates": {
+    "primary": {
+      "lat": null,
+      "lng": null,
+      "label": "Haspielaw Farm (postcode ML3 8RX)"
+    },
+    "points": [
+      {
+        "label": "Haspielaw Farm site",
+        "lat": null,
+        "lng": null,
+        "status": "UNKNOWN",
+        "note": "Not sourced this pass — postcode only (ML3 8RX). DERIVED BY KILBRIDE: not calculable — no coordinates, only a postcode."
+      }
+    ]
+  },
+  "site_area": {
+    "text": "UNKNOWN — no site area found this pass.",
+    "status": "UNKNOWN"
+  },
+  "current_status": "Pipeline stage. As of Foxglove's December 2025 tracking, the site had not yet appeared by name on the relevant council planning portal — meaning it may be pre-PAN, or the tracker simply hadn't matched it yet. Not re-checked against a live portal this pass.",
+  "owner": "UNKNOWN",
+  "developer_operator": "Apatura",
+  "identification_confidence": {
+    "level": "Medium",
+    "notes": "The address (ML3 8RX) is precise and comes from a structured campaign-group table (Foxglove) that is explicit about what it does and doesn't know — a higher-trust source pattern than a vague news mention. Independently corroborated by two further outlets (The Scotsman; Bella Caledonia's collation) confirming a South Lanarkshire Apatura site called \"Haspielaw\" exists. But this is the thinnest-sourced record in the whole dataset so far — genuinely, not just because it wasn't looked into further."
+  },
+  "why_it_matters": "This is the batch's clearest example of a developer disclosing a site's existence without disclosing almost anything else about it — useful for Kilbride precisely as a case study in what \"pipeline\" actually means for some proposals: a real address, a real developer with a track record of delivering elsewhere in Scotland, and otherwise close to nothing in the public record.",
+  "sections": {
+    "land": [
+      {
+        "fact": "No site area, current land use, ownership, or environmental designation found this pass. ML3 postcode places it in the Hamilton area of South Lanarkshire, not adjacent to any other candidate in this dataset.",
+        "status": "UNKNOWN",
+        "source": null
+      }
+    ],
+    "grid": {
+      "narrative": "UNKNOWN — no substation, connection point, or capacity figure disclosed by Apatura for this specific site. Not to be confused with the well-documented Coalburn/Elvanfoot/Redshaw grid data in KIB-0004 and KIB-0012 — Haspielaw is a different part of South Lanarkshire and there is no evidence connecting it to that corridor.",
+      "facts": [
+        {
+          "fact": "Substation, connection point, and capacity for Haspielaw",
+          "status": "UNKNOWN",
+          "source": null
+        }
+      ]
+    },
+    "power_generation": {
+      "assets": [
+        {
+          "asset": "Haspielaw Farm Data Centre (proposed)",
+          "technology": "Hyperscale data centre",
+          "capacity": "~250MW",
+          "status": "Pipeline / pre-PAN or not yet matched by tracker",
+          "distance": "On site",
+          "source": "Foxglove — DEVELOPER CLAIM — UNVERIFIED, and specifically not even a developer claim: this is Foxglove's own outside ESTIMATE, explicitly labelled as such in their source table, because Apatura itself has not disclosed a figure."
+        }
+      ],
+      "notes": "Contrast: Apatura has disclosed developer-confirmed MW figures for its other Scottish sites (Ravenscraig 550MW, Ochiltree/Cumnock 200MW, Coldstream 300MW) directly to trade press. The absence of a disclosed figure specifically for Haspielaw is itself a data point, not just a gap."
+    },
+    "planning": [
+      {
+        "item": "Planning reference / application stage / decision-maker",
+        "detail": "No reference number, application stage, or decision-maker confirmed this pass.",
+        "status": "UNKNOWN",
+        "source": null
+      }
+    ],
+    "connectivity": {
+      "fibre": { "text": "Not researched this pass.", "status": "UNKNOWN" },
+      "road": { "text": "Not researched this pass.", "status": "UNKNOWN" },
+      "rail": { "text": "Not researched this pass.", "status": "UNKNOWN" },
+      "port": { "text": "Not researched this pass.", "status": "UNKNOWN" }
+    },
+    "water": {
+      "usable_permitted_supply": { "text": "Not researched this pass.", "status": "UNKNOWN" }
+    },
+    "community": {
+      "independent_evidence": [],
+      "developer_claims": [],
+      "notes": "UNKNOWN — not researched this pass, and no evidence surfaced incidentally either (in contrast to, say, KIB-0005, where community evidence was abundant even before being specifically sought)."
+    },
+    "other_infrastructure": []
+  },
+  "timeline": [
+    {
+      "date": "by Dec 2025",
+      "event": "Site listed in Foxglove's structured tracker of Scottish hyperscale proposals, address given, capacity marked \"n/a\" (undisclosed)",
+      "source": "Foxglove"
+    },
+    {
+      "date": "by Dec 2025",
+      "event": "Corroborated independently by The Scotsman's \"17 locations\" article, naming \"Haspielaw in South Lanarkshire\" among emerging sites",
+      "source": "The Scotsman"
+    }
+  ],
+  "derived_data": [
+    {
+      "claim": "Precise site coordinates",
+      "status": "DERIVED BY KILBRIDE — not calculable — no coordinates, only a postcode."
+    }
+  ],
+  "opportunities": [
+    "None assessable from current evidence."
+  ],
+  "constraints": [
+    {
+      "constraint": "Near-total absence of public information relative to every other proposed-load candidate in this dataset",
+      "type": "KNOWN CONSTRAINT for Kilbride's own confidence in this record",
+      "basis": "This research pass"
+    },
+    {
+      "constraint": "Possible non-progression — Apatura has previously relocated a proposal (Plean/Falkirk, moved 3 miles after the original site didn't work out); Haspielaw not appearing on the planning portal by Dec 2025 could mean early-stage, or could mean stalled/superseded",
+      "type": "POTENTIAL CONSTRAINT",
+      "basis": "idcnova (Plean precedent); Foxglove"
+    }
+  ],
+  "intelligence_summary": {
+    "what_we_know": [
+      "A precise address (ML3 8RX), a credible developer (Apatura, with a real track record elsewhere in Scotland), and independent corroboration from two sources that this proposal exists in some form."
+    ],
+    "what_we_dont_know": [
+      "Essentially everything else — MW, grid connection, planning status, land area, ownership, community reaction."
+    ],
+    "what_changed_recently": null,
+    "further_investigation": [
+      "Whether this site has since appeared on South Lanarkshire Council's planning portal.",
+      "Whether it is still an active Apatura project at all."
+    ],
+    "overall_confidence": "LOW. This is an honest, deliberately thin record — the schema calls for marking gaps aggressively rather than padding them, and this site has more gaps than facts."
+  },
+  "sources": [
+    {
+      "source_id": "S1",
+      "title": "Data centres planned for Scotland could use three times the power… (structured site table)",
+      "organisation": "Foxglove",
+      "date": "by Dec 2025",
+      "classification": "Secondary (campaign group, structured/explicit about unknowns)",
+      "claims_supported": "Site existence, address, MW estimate",
+      "url": null
+    },
+    {
+      "source_id": "S2",
+      "title": "Revealed: 17 locations of Scotland's new hyperscale data centres",
+      "organisation": "The Scotsman",
+      "date": "by Dec 2025",
+      "classification": "Secondary (trade/news press)",
+      "claims_supported": "Independent corroboration of site existence",
+      "url": null
+    },
+    {
+      "source_id": "S3",
+      "title": "Oppose AI Data Centres In Edinburgh (Apatura portfolio collation)",
+      "organisation": "Bella Caledonia",
+      "date": "current",
+      "classification": "Secondary (blog, collating public sources)",
+      "claims_supported": "Developer portfolio corroboration",
+      "url": null
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Kilbride Systems KIB Site Record",
+  "description": "See SCHEMA.md in this folder for the human-readable explanation of every field.",
+  "type": "object",
+  "required": ["id", "name", "site_type", "location", "coordinates", "current_status", "sources"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^KIB-[0-9]{4}$" },
+    "name": { "type": "string" },
+    "official_name": { "type": "string" },
+    "alternative_names": { "type": "array", "items": { "type": "string" } },
+    "site_type": { "type": "string" },
+    "location": {
+      "type": "object",
+      "properties": {
+        "description": { "type": "string" },
+        "local_authority": { "type": "string" },
+        "region": { "type": "string" }
+      }
+    },
+    "coordinates": {
+      "type": "object",
+      "properties": {
+        "primary": {
+          "type": "object",
+          "properties": {
+            "lat": { "type": ["number", "null"] },
+            "lng": { "type": ["number", "null"] },
+            "label": { "type": "string" }
+          }
+        },
+        "points": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "label": { "type": "string" },
+              "lat": { "type": ["number", "null"] },
+              "lng": { "type": ["number", "null"] },
+              "status": { "type": "string" },
+              "note": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+    "site_area": {
+      "type": "object",
+      "properties": {
+        "text": { "type": "string" },
+        "status": { "type": "string" }
+      }
+    },
+    "current_status": { "type": "string" },
+    "owner": { "type": "string" },
+    "developer_operator": { "type": "string" },
+    "identification_confidence": {
+      "type": "object",
+      "properties": {
+        "level": { "type": "string" },
+        "notes": { "type": "string" }
+      }
+    },
+    "why_it_matters": { "type": "string" },
+    "sections": { "type": "object" },
+    "timeline": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "date": { "type": "string" },
+          "event": { "type": "string" },
+          "source": { "type": "string" }
+        }
+      }
+    },
+    "derived_data": { "type": "array" },
+    "opportunities": { "type": "array" },
+    "constraints": { "type": "array" },
+    "intelligence_summary": { "type": "object" },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "source_id": { "type": "string" },
+          "title": { "type": "string" },
+          "organisation": { "type": "string" },
+          "date": { "type": "string" },
+          "classification": { "type": "string" },
+          "claims_supported": { "type": "string" },
+          "url": { "type": ["string", "null"] }
+        }
+      }
+    }
+  }
+}
